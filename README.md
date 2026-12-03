@@ -258,6 +258,13 @@ Demo iki modda çalışır: `python app.py` (4B, en iyi kalite) ve `python app.p
 
 ## Kurulum ve kullanım
 
+**Hızlı yol:** eğitilmiş sınıflandırıcı ve OOD bankaları [v1.0 sürümünde](https://github.com/gunbaz/domates-asistani/releases/tag/v1.0).
+`models/` klasörüne koyarsanız aşağıdaki `train_mixed.py` ve `ood.py build` adımlarını atlayabilirsiniz:
+
+```bash
+gh release download v1.0 -R gunbaz/domates-asistani -D models
+```
+
 ```bash
 python3 -m venv .venv && source .venv/bin/activate   # Python 3.12
 pip install -r requirements.txt
