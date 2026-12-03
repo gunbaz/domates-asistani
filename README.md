@@ -278,6 +278,12 @@ python app.py                                        # http://127.0.0.1:7860  (-
 python -m pytest                                     # birim testleri
 ```
 
+**Telefondan kullanım (iPhone/Android, App Store gerekmez):** Mac'te `python app.py --telefon` çalıştırın; ekranda
+yazan `http://<Mac IP>:7860` adresini aynı Wi-Fi'deki telefonda Safari ile açın ve **Paylaş → Ana Ekrana Ekle** deyin.
+Uygulama ikonuyla tam ekran açılır, fotoğrafı doğrudan kamerayla çekebilirsiniz. Hesaplama Mac'te yapılır.
+Evin dışından erişim için Mac'e ve telefona [Tailscale](https://tailscale.com) kurup Mac'in Tailscale adresini kullanın
+(uygulamayı herkese açık internete açmayın).
+
 | Script | Ne yapar |
 |---|---|
 | `prepare_data.py`, `prepare_plantdoc.py` | Veriyi tek zip'e paketler, bölmeleri/katları üretir |

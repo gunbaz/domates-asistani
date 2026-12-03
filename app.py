@@ -3,6 +3,7 @@
 Kullanım:
     python app.py            # Gemma 3 4B (en iyi kalite)   http://127.0.0.1:7860
     python app.py --fast     # Gemma 3 1B + damıtılmış LoRA (~3 kat hızlı)
+    python app.py --telefon  # aynı Wi-Fi'deki telefondan aç; Safari > Ana Ekrana Ekle
 """
 import argparse
 import sys
@@ -84,5 +85,21 @@ with gr.Blocks(title="Domates Hastalık Asistanı") as demo:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--fast", action="store_true", help="Gemma 1B + LoRA (damıtılmış) ile hızlı mod")
+    ap.add_argument("--telefon", action="store_true",
+                    help="Aynı ağdaki telefondan (veya Tailscale ile dışarıdan) erişime aç")
+    ap.add_argument("--port", type=int, default=7860)
     _args = ap.parse_args()
-    demo.launch()
+    if _args.telefon:
+        import socket
+        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        try:
+            s.connect(("10.255.255.255", 1))  # paket gönderilmez; yalnızca yerel IP'yi öğrenmek için
+            ip = s.getsockname()[0]
+        except OSError:
+            ip = "<Mac'in IP adresi>"
+        finally:
+            s.close()
+        print(f"\n📱 Telefondan aç (aynı Wi-Fi): http://{ip}:{_args.port}\n"
+              f"   Safari > Paylaş > Ana Ekrana Ekle ile uygulama gibi kullan.\n")
+    demo.launch(server_name="0.0.0.0" if _args.telefon else "127.0.0.1", server_port=_args.port,
+                pwa=True, favicon_path=str(ROOT / "docs" / "icon.png"))
