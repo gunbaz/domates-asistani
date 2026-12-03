@@ -1,0 +1,10 @@
+{
+ "cihaz": "Apple M6, 16 GB, macOS 27.0",
+ "sınıflandırıcı_ms": 7.7,
+ "dikkat_haritası_ms": 10.2,
+ "arama_ms": 5.6,
+ "dil_modeli": "~/.cache/bitki-models/gemma-3-text-4b-it-4bit",
+ "dil_modeli_token_sn": 55.6,
+ "uçtan_uca_cevap_sn": 10.9,
+ "teşhis": "Mildiyö (geç yanıklık)"
+}

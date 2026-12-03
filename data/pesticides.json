@@ -1,0 +1,2251 @@
+{
+ "entries": [
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "32000 IU/mg Bacillus thrungiensis berliner var. kurstaki",
+   "formulation": "WG",
+   "dose": "100 g",
+   "phi_days": "-",
+   "moa": "11A",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "240 g/l Metaflumizone",
+   "formulation": "SC",
+   "dose": "100 ml/da",
+   "phi_days": "3",
+   "moa": "22B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": []
+  },
+  {
+   "topic": "Yaprakbiti",
+   "category": "güvenli",
+   "active": "Azadirachtin 10 g/l",
+   "formulation": "EC",
+   "dose": "500 ml",
+   "phi_days": "3",
+   "moa": "18B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": []
+  },
+  {
+   "topic": "Yaprakbiti",
+   "category": "güvenli",
+   "active": "Chlorpyrifos Methyl 227 g/l",
+   "formulation": "EC",
+   "dose": "375 ml/da",
+   "phi_days": "7",
+   "moa": "1B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": []
+  },
+  {
+   "topic": "Kırmızıörümcekler",
+   "category": "güvenli",
+   "active": "Etoxazole 110 g/l",
+   "formulation": "SC",
+   "dose": "35 ml",
+   "phi_days": "3",
+   "moa": "10B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "spider_mites"
+   ]
+  },
+  {
+   "topic": "Kırmızıörümcekler",
+   "category": "güvenli",
+   "active": "Fenpyroximate 50 g/l",
+   "formulation": "SC",
+   "dose": "75 ml (sebze)",
+   "phi_days": "14",
+   "moa": "21A",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "spider_mites"
+   ]
+  },
+  {
+   "topic": "Yeşilkurt",
+   "category": "güvenli",
+   "active": "Metaflumizone 240g/l",
+   "formulation": "SC",
+   "dose": "100 ml/da",
+   "phi_days": "3",
+   "moa": "22B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Yeşilkurt",
+   "category": "güvenli",
+   "active": "32000 IU/mg Bacillus thrungiensis berliner var. kurstaki",
+   "formulation": "WP",
+   "dose": "100 g",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Yeşilkurt",
+   "category": "kontrollü",
+   "active": "Lambda Cyhalothrin 50 g/l",
+   "formulation": "EC/CS",
+   "dose": "50 ml/da",
+   "phi_days": "3",
+   "moa": "3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Yeşilkurt",
+   "category": "kontrollü",
+   "active": "Novaluron 100 g/l",
+   "formulation": "SC",
+   "dose": "60 ml/da",
+   "phi_days": "7",
+   "moa": "15",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Yeşilkurt",
+   "category": "kontrollü",
+   "active": "Malathion 650 g/l",
+   "formulation": "EC",
+   "dose": "170 ml/da",
+   "phi_days": "7",
+   "moa": "1B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Pamuk yaprakkurdu",
+   "category": "güvenli",
+   "active": "Methoxyfenozide 240 g/l",
+   "formulation": "SC",
+   "dose": "50 ml/da (domates-sera)",
+   "phi_days": "1",
+   "moa": "18",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Pamuk yaprakkurdu",
+   "category": "kontrollü",
+   "active": "Novaluron 100 g/l",
+   "formulation": "EC",
+   "dose": "60 ml/da (domates- sera)",
+   "phi_days": "7",
+   "moa": "15",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Kök-Ur Nematodları",
+   "category": "güvenli",
+   "active": "Dazomet % 97",
+   "formulation": "",
+   "dose": "40-50 kg/da",
+   "phi_days": "",
+   "moa": "1A;Z",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Kök-Ur Nematodları",
+   "category": "kontrollü",
+   "active": "Fosthiazate %10",
+   "formulation": "",
+   "dose": "4 kg/da (domates)",
+   "phi_days": "-",
+   "moa": "1B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Kök-Ur Nematodları",
+   "category": "kontrollü",
+   "active": "Fosthiazate 900 g/lt",
+   "formulation": "EC",
+   "dose": "500 ml/da (domates)",
+   "phi_days": "-",
+   "moa": "1B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Tea tree oil 222,5 g/l",
+   "formulation": "EC",
+   "dose": "150 ml",
+   "phi_days": "-",
+   "moa": "46",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Trichoderma harzianum rifai ırkı KRL- AG2 (T22) 400 milyon spor/gr",
+   "formulation": "WP",
+   "dose": "60 g",
+   "phi_days": "-",
+   "moa": "BM02",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Fenhexamid 500 g/l",
+   "formulation": "SC",
+   "dose": "100 ml",
+   "phi_days": "28",
+   "moa": "17",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Pyrimethanil 300 g/l",
+   "formulation": "SC",
+   "dose": "125 ml",
+   "phi_days": "14",
+   "moa": "9",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "kontrollü",
+   "active": "Cyprodinil+ Fludioxonil %37.5+25",
+   "formulation": "WG",
+   "dose": "60 g",
+   "phi_days": "7",
+   "moa": "9;12",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "kontrollü",
+   "active": "Imazalil 500 g/l",
+   "formulation": "EC",
+   "dose": "30 ml",
+   "phi_days": "3",
+   "moa": "3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "güvenli",
+   "active": "Azoxystrobin 250 g/l",
+   "formulation": "SC",
+   "dose": "75 ml",
+   "phi_days": "3",
+   "moa": "11",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "güvenli",
+   "active": "Chlorothalonil 500 g/l",
+   "formulation": "FL",
+   "dose": "175 ml",
+   "phi_days": "3",
+   "moa": "M5",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "güvenli",
+   "active": "Chlorothalonil % 75",
+   "formulation": "WP",
+   "dose": "150 g",
+   "phi_days": "3",
+   "moa": "M5",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "güvenli",
+   "active": "Cymoxanil %50",
+   "formulation": "WP",
+   "dose": "50 g",
+   "phi_days": "3",
+   "moa": "27",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "güvenli",
+   "active": "Fosetyl-Al % 80",
+   "formulation": "WP",
+   "dose": "250 g",
+   "phi_days": "7",
+   "moa": "33",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "güvenli",
+   "active": "Maneb %80",
+   "formulation": "WP",
+   "dose": "200 g",
+   "phi_days": "28",
+   "moa": "M3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "güvenli",
+   "active": "Propomacarb-HCL + Fosetyl-Al 530 g/l + 310 g/l",
+   "formulation": "SL",
+   "dose": "200 ml",
+   "phi_days": "3",
+   "moa": "28;33",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "kontrollü",
+   "active": "Propomacarb-HCL + Fenamidone 375g/l + 75g/l",
+   "formulation": "SC",
+   "dose": "200 ml/da",
+   "phi_days": "3",
+   "moa": "28;11",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "kontrollü",
+   "active": "Dimethomorph + Azoxystrobin %40 + %20",
+   "formulation": "WG",
+   "dose": "100 g",
+   "phi_days": "7",
+   "moa": "40;11",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "kontrollü",
+   "active": "Fluazinam + Azoxystrobin 375g/l + 150 g/l",
+   "formulation": "SC",
+   "dose": "50 ml/da",
+   "phi_days": "3",
+   "moa": "29;11",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyö",
+   "category": "kontrollü",
+   "active": "Metalaxyl- m + Acibenzolar-s-methyl %40 + %4",
+   "formulation": "WG",
+   "dose": "30 g/da",
+   "phi_days": "7",
+   "moa": "4;P1",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Külleme",
+   "category": "güvenli",
+   "active": "Triadimenol 250 g/l",
+   "formulation": "EC",
+   "dose": "40 ml",
+   "phi_days": "3",
+   "moa": "3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Külleme",
+   "category": "güvenli",
+   "active": "Tea tree oil 222,5 g/l",
+   "formulation": "EC",
+   "dose": "200 ml",
+   "phi_days": "",
+   "moa": "46",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Külleme",
+   "category": "kontrollü",
+   "active": "Chlorothalonil + Tebuconazole 375 g/l + 125 g/l",
+   "formulation": "SC",
+   "dose": "100 ml/da",
+   "phi_days": "7",
+   "moa": "M5;3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Azoxystrobin 250 g/l",
+   "formulation": "SC",
+   "dose": "75 ml",
+   "phi_days": "3",
+   "moa": "11",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Tebuconazole % 25",
+   "formulation": "WP",
+   "dose": "50 g",
+   "phi_days": "7",
+   "moa": "3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Tebuconazole 250 g/l",
+   "formulation": "EC",
+   "dose": "50 ml",
+   "phi_days": "7",
+   "moa": "3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Maneb %80",
+   "formulation": "WP",
+   "dose": "200 g",
+   "phi_days": "28",
+   "moa": "M3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Erken Yaprak Yanıklığı",
+   "category": "kontrollü",
+   "active": "Azoxystrobin + Difenoconazole 200 g/l+125 g/l",
+   "formulation": "SC",
+   "dose": "60 ml",
+   "phi_days": "3",
+   "moa": "11;3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Erken Yaprak Yanıklığı",
+   "category": "kontrollü",
+   "active": "Imazalil 500 g/l",
+   "formulation": "EC",
+   "dose": "30 ml",
+   "phi_days": "3",
+   "moa": "3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Erken Yaprak Yanıklığı",
+   "category": "kontrollü",
+   "active": "Tebuconazole +Azoxystrobin 200g/ + 120 g/l",
+   "formulation": "SC",
+   "dose": "100 ml/da",
+   "phi_days": "3",
+   "moa": "3;11",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Erken Yaprak Yanıklığı",
+   "category": "kontrollü",
+   "active": "Chlorothalonil+ Dimethomorph %40 + %4",
+   "formulation": "WG",
+   "dose": "250 g/da",
+   "phi_days": "7",
+   "moa": "M5;40",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Beyaz Çürüklük",
+   "category": "kontrollü",
+   "active": "Cyprodinil + Fludioxonil 150 g/l+100 g/l",
+   "formulation": "SC",
+   "dose": "150 g",
+   "phi_days": "1",
+   "moa": "9;12",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Beyaz Çürüklük",
+   "category": "geçici",
+   "active": "Boscalid+ Pyraclostrobin % 26,7+% 6,7",
+   "formulation": "WG",
+   "dose": "150 g",
+   "phi_days": "3",
+   "moa": "7;11",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Toprak kökenli hastalıklar",
+   "category": "güvenli",
+   "active": "Trichoderma harzianum 1x 10 8 Cfu/g",
+   "formulation": "WP",
+   "dose": "10 g/m 2",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Toprak kökenli hastalıklar",
+   "category": "güvenli",
+   "active": "Hymexazol 360 g/l",
+   "formulation": "SL",
+   "dose": "150 ml (3 litre/m 2 mahlül-domates fidelik)",
+   "phi_days": "7",
+   "moa": "32",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Toprak kökenli hastalıklar",
+   "category": "güvenli",
+   "active": "Thiram % 80",
+   "formulation": "WP/WG",
+   "dose": "200 g/ 100 kg tohum",
+   "phi_days": "14",
+   "moa": "M3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Toprak kökenli hastalıklar",
+   "category": "güvenli",
+   "active": "Tolclophos Methyl % 50",
+   "formulation": "WP",
+   "dose": "1000 g/da (toprak ve bitki uygulaması)",
+   "phi_days": "-",
+   "moa": "14",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Toprak kökenli hastalıklar",
+   "category": "güvenli",
+   "active": "Hydroxyquinoline 500 g/l",
+   "formulation": "SL",
+   "dose": "200 ml/da",
+   "phi_days": "28",
+   "moa": "-",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Toprak kökenli hastalıklar",
+   "category": "güvenli",
+   "active": "Maneb %80",
+   "formulation": "WP",
+   "dose": "200 g/100 kg tohum",
+   "phi_days": "28",
+   "moa": "M3",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Toprak kökenli hastalıklar",
+   "category": "güvenli",
+   "active": "Metalaxyl – m 350 g/l",
+   "formulation": "ES",
+   "dose": "100 ml/100 kg tohum",
+   "phi_days": "-",
+   "moa": "4",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Toprak kökenli hastalıklar",
+   "category": "kontrollü",
+   "active": "Fludioxonil + Metalaxyl –m 25 g/l + 10 g/l",
+   "formulation": "FS",
+   "dose": "10 ml/m 2 /4 l su",
+   "phi_days": "14",
+   "moa": "12;4",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Bakteriyel Leke ( Xanthomonas vesicatoria )",
+   "category": "geçici",
+   "active": "% 50 Metalik bakıra eşdeğer bakır oksiklorid",
+   "formulation": "WP",
+   "dose": "300-400 g",
+   "phi_days": "14",
+   "moa": "M1",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Leke ( Xanthomonas vesicatoria )",
+   "category": "geçici",
+   "active": "400 g/l Metalik bakıra eşdeğer bakır hidroksit",
+   "formulation": "SC",
+   "dose": "200 ml",
+   "phi_days": "14",
+   "moa": "M1",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek ( P.s. tomato )",
+   "category": "güvenli",
+   "active": "222,5 g/l Tea tree oil",
+   "formulation": "EC",
+   "dose": "200 ml",
+   "phi_days": "-",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek ( P.s. tomato )",
+   "category": "geçici",
+   "active": "%50 Metalik bakıra eşdeğer bakır oksiklorid",
+   "formulation": "WP",
+   "dose": "300-400 g",
+   "phi_days": "14",
+   "moa": "M1",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek ( P.s. tomato )",
+   "category": "geçici",
+   "active": "%50 Metalik bakıra eşdeğer bakır hidroksit",
+   "formulation": "WP",
+   "dose": "250 g/da",
+   "phi_days": "7",
+   "moa": "M1",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek ( P.s. tomato )",
+   "category": "geçici",
+   "active": "Yağ ve rosin asitlerinin bakır tuzları 51.4 g/l",
+   "formulation": "EC",
+   "dose": "200 ml/da",
+   "phi_days": "7",
+   "moa": "M1",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "güvenli",
+   "active": "%25 Rimsulfuron",
+   "formulation": "WG - SG",
+   "dose": "5 g/da + 25 ml/da yayıcı yapıştırıcı)",
+   "phi_days": "-",
+   "moa": "B",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "güvenli",
+   "active": "100 g/l Cycloxydim",
+   "formulation": "EC",
+   "dose": "200 ml/da + 100 ml/da Zillion çıkış sonrası",
+   "phi_days": "-",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "güvenli",
+   "active": "116,2 g/l Clethodim",
+   "formulation": "EC",
+   "dose": "60-80 ml/da",
+   "phi_days": "28",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "kontrollü",
+   "active": "125 g/l Fluazifop-p-butyl",
+   "formulation": "EC",
+   "dose": "100 ml/da",
+   "phi_days": "",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "kontrollü",
+   "active": "150 g/l Fluazifop-p-butyl",
+   "formulation": "EC",
+   "dose": "75 ml/da",
+   "phi_days": "28",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "kontrollü",
+   "active": "330 g/l Pendimethalin",
+   "formulation": "EC",
+   "dose": "500 ml/da",
+   "phi_days": "",
+   "moa": "K1",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "kontrollü",
+   "active": "40 g/l Quizalofop-p-tefuryl",
+   "formulation": "EC",
+   "dose": "150 ml/da",
+   "phi_days": "",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "kontrollü",
+   "active": "45 g/l Tepraloxydim",
+   "formulation": "EC",
+   "dose": "100-150 ml/da",
+   "phi_days": "28",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "kontrollü",
+   "active": "50 g/l Quizalofop-p-ethyl",
+   "formulation": "EC",
+   "dose": "100 ml/da",
+   "phi_days": "",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Yabancı Ot",
+   "category": "kontrollü",
+   "active": "50 g/l Quizalofop-p-ethyl",
+   "formulation": "EW",
+   "dose": "100 ml/da",
+   "phi_days": "",
+   "moa": "",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": []
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Pyriproxyfen 50 g/l",
+   "formulation": "EC",
+   "dose": "100 ml (larva, pupa, ergin) (patlıcan, domates, biber,hıyar)",
+   "phi_days": "1",
+   "moa": "7C",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Beauveria bassiana ATCC 74040 Irkı (min.2.3x10 7 ) %7,16",
+   "formulation": "SC",
+   "dose": "125 ml (domates)",
+   "phi_days": "",
+   "moa": "11",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Beauveria bassiana PPRI 5339 ırkı >8.0 x 10 9 cfu/ml",
+   "formulation": "OD",
+   "dose": "50 ml (biber, domates, patlıcan)",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Pyrethrin 40 g/l",
+   "formulation": "EC",
+   "dose": "80 ml (larva, pupa) (domates)",
+   "phi_days": "3",
+   "moa": "3A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Portakal yağı 60 g/l",
+   "formulation": "SL",
+   "dose": "200 ml (biber, domates, hıyar)",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Pyriproxyfen 100 g/l",
+   "formulation": "EC",
+   "dose": "50 ml (patlıcan, domates, biber, hıyar, kabak)",
+   "phi_days": "3",
+   "moa": "7C",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Cyantraniliprole 200 g/l",
+   "formulation": "SC",
+   "dose": "50 ml/da (kabak, biber, domates, hıyar)",
+   "phi_days": "1",
+   "moa": "28",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Azadirachtin 10 g/l",
+   "formulation": "",
+   "dose": "500 ml (domates)",
+   "phi_days": "3",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Azadirachtin 40 g/l",
+   "formulation": "EC",
+   "dose": "150 ml",
+   "phi_days": "3 gün",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Spirotetramat 100 g/l",
+   "formulation": "SC",
+   "dose": "100 ml (larva pupa) (patlıcan, domates)",
+   "phi_days": "3",
+   "moa": "23",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Buprofezin 400 g/l",
+   "formulation": "SC",
+   "dose": "100 ml (larva, pupa) (patlıcan, domates)",
+   "phi_days": "7",
+   "moa": "16",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "güvenli",
+   "active": "Pyridaben %20",
+   "formulation": "WP",
+   "dose": "100 g (larva, pupa, ergin) (domates)",
+   "phi_days": "3",
+   "moa": "21A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "kontrollü",
+   "active": "Acetamiprid %20",
+   "formulation": "SP",
+   "dose": "30 g larva, ergin (domates, biber, patlıcan)",
+   "phi_days": "3",
+   "moa": "4A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "kontrollü",
+   "active": "Acetamiprid %50",
+   "formulation": "WDG",
+   "dose": "12 g (domates)",
+   "phi_days": "3",
+   "moa": "4A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "kontrollü",
+   "active": "Acetamiprid 200 g/l",
+   "formulation": "SL",
+   "dose": "25 ml (biber, domates,",
+   "phi_days": "3",
+   "moa": "4A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "kontrollü",
+   "active": "Thiamethoxam 240 g/l",
+   "formulation": "SC",
+   "dose": "100 ml/da (larva, pupa, ergin) damlama sulama (domates)",
+   "phi_days": "5",
+   "moa": "4A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Beyaz Sinek",
+   "category": "kontrollü",
+   "active": "Thiacloprid 240 g/l",
+   "formulation": "OD",
+   "dose": "50 ml (Domates, biber)",
+   "phi_days": "3",
+   "moa": "4A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Yaprak galeri sineği",
+   "category": "güvenli",
+   "active": "Cyromazine %75",
+   "formulation": "WP",
+   "dose": "20g/da (domates)",
+   "phi_days": "14",
+   "moa": "17",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Yaprak galeri sineği",
+   "category": "güvenli",
+   "active": "Cyantraniliprole 100 g/l",
+   "formulation": "OD",
+   "dose": "75 ml",
+   "phi_days": "3",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Yaprak galeri sineği",
+   "category": "güvenli",
+   "active": "Azadirachtin 40 g/l",
+   "formulation": "EC",
+   "dose": "200 ml (domates, hıyar,)",
+   "phi_days": "3",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Yaprak galeri sineği",
+   "category": "güvenli",
+   "active": "Spinosad 480 g/l",
+   "formulation": "SC",
+   "dose": "25 ml + 125 ml yayıcı yapıştırıcı",
+   "phi_days": "3",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Yaprak galeri sineği",
+   "category": "güvenli",
+   "active": "Flonicamid %50",
+   "formulation": "WG",
+   "dose": "15 g (domates, biber, hıyar)",
+   "phi_days": "1",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 123,
+   "classes": []
+  },
+  {
+   "topic": "Yaprakbiti",
+   "category": "güvenli",
+   "active": "Azadirachtin 10 g/l",
+   "formulation": "EC",
+   "dose": "500 ml (domates,biber)",
+   "phi_days": "3",
+   "moa": "18B",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Yaprakbiti",
+   "category": "güvenli",
+   "active": "Acetamiprid %20",
+   "formulation": "SP",
+   "dose": "25 g ergin, nimf",
+   "phi_days": "3",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 124,
+   "classes": []
+  },
+  {
+   "topic": "Kırmızı örümceğe",
+   "category": "güvenli",
+   "active": "Bifenazate 240 g/l",
+   "formulation": "SC",
+   "dose": "60 ml (domates hıyar patlıcan)",
+   "phi_days": "1",
+   "moa": "20D",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": [
+    "spider_mites"
+   ]
+  },
+  {
+   "topic": "Kırmızı örümceğe",
+   "category": "güvenli",
+   "active": "Bifenazate 240 g/l",
+   "formulation": "SC",
+   "dose": "60 ml/da (domates)",
+   "phi_days": "3",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 125,
+   "classes": [
+    "spider_mites"
+   ]
+  },
+  {
+   "topic": "Thrips",
+   "category": "güvenli",
+   "active": "Azadirachtin 10 g/l",
+   "formulation": "EC",
+   "dose": "500 ml (biber, domates, hıyar, patlıcan)",
+   "phi_days": "3",
+   "moa": "18 B",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 126,
+   "classes": []
+  },
+  {
+   "topic": "Thrips",
+   "category": "güvenli",
+   "active": "Spinosad 480 g/l (biber, domates, hıyar, patlıcan)",
+   "formulation": "SC",
+   "dose": "20 ml / da (biber, domates, hıyar, patlıcan)",
+   "phi_days": "3",
+   "moa": "5",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 126,
+   "classes": []
+  },
+  {
+   "topic": "Thrips",
+   "category": "güvenli",
+   "active": "Beauveria bassiana PPRI 5339 ırkı >8.0 x 10 9 cfu/ml",
+   "formulation": "OD",
+   "dose": "50 ml (Patlıcan, biber, domates)",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 126,
+   "classes": []
+  },
+  {
+   "topic": "Thrips",
+   "category": "güvenli",
+   "active": "Verticillium lecanii strain Bb-1 %1,5 - 1x10 8 kob/ml",
+   "formulation": "SL",
+   "dose": "250 ml / da",
+   "phi_days": "",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 126,
+   "classes": []
+  },
+  {
+   "topic": "Thrips",
+   "category": "güvenli",
+   "active": "Spinosad 240 g/l",
+   "formulation": "SC",
+   "dose": "40 ml / da (biber, domates, hıyar, patlıcan)",
+   "phi_days": "3",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 126,
+   "classes": []
+  },
+  {
+   "topic": "Thrips",
+   "category": "güvenli",
+   "active": "Neem Yağı 790 g/l + Azadirachtin 0,3 g/l",
+   "formulation": "EC",
+   "dose": "500 ml (biber, domates, hıyar, patlıcan)",
+   "phi_days": "3",
+   "moa": "18 B",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 126,
+   "classes": []
+  },
+  {
+   "topic": "Thrips",
+   "category": "güvenli",
+   "active": "Azadirachtin 10 g/l",
+   "formulation": "EC",
+   "dose": "500 ml (biber, domates, hıyar, patlıcan)",
+   "phi_days": "3",
+   "moa": "18 B",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 126,
+   "classes": []
+  },
+  {
+   "topic": "Thrips",
+   "category": "kontrollü",
+   "active": "Acrinathrin 75 g/l",
+   "formulation": "EW",
+   "dose": "80 ml (biber), 75 ml (patlıcan, domates),",
+   "phi_days": "3 gün",
+   "moa": "3A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 126,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Spinosad 480 g/l",
+   "formulation": "SC",
+   "dose": "25 ml (domates)",
+   "phi_days": "3",
+   "moa": "5",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Spinosad 240 g/l",
+   "formulation": "SC",
+   "dose": "50 ml",
+   "phi_days": "3",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Azadirachtin 10 g/l",
+   "formulation": "EC",
+   "dose": "500 ml",
+   "phi_days": "3",
+   "moa": "18 B",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Azadirachtin A10 g/l",
+   "formulation": "EC",
+   "dose": "300 ml",
+   "phi_days": "3",
+   "moa": "18B",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Metaflumizone 240g/l",
+   "formulation": "SC",
+   "dose": "100 ml/da (domates)",
+   "phi_days": "3",
+   "moa": "22 B",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis kurstaki EG 2348 24.000 UI / mg",
+   "formulation": "SC",
+   "dose": "150 ml",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis subsp kurstaki ABTS-351 ırkı 32000 CLU/mg",
+   "formulation": "WG",
+   "dose": "100 g",
+   "phi_days": "-",
+   "moa": "11A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis %50",
+   "formulation": "WG",
+   "dose": "120 g",
+   "phi_days": "-",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis var. kurstaki 16000 IU/mg",
+   "formulation": "OD",
+   "dose": "200 ml",
+   "phi_days": "-",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis var. kurstaki strain PB-54 16000 IU/mg",
+   "formulation": "SC",
+   "dose": "200 ml/da",
+   "phi_days": "-",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis var. aizawai strain ABTS-1857 35000 DBM/mg",
+   "formulation": "WG",
+   "dose": "150 g",
+   "phi_days": "-",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis var. kurstaki 16000 IU/mg",
+   "formulation": "WP",
+   "dose": "200 g",
+   "phi_days": "-",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 127,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Novaluron 100 g/l",
+   "formulation": "SC",
+   "dose": "90 ml",
+   "phi_days": "3",
+   "moa": "15",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 128,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Flubendiamide 222 g/l",
+   "formulation": "SC",
+   "dose": "30 ml",
+   "phi_days": "1",
+   "moa": "28",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 128,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Metaflumizone 240 g/l",
+   "formulation": "SC",
+   "dose": "100 ml / da",
+   "phi_days": "3",
+   "moa": "22B",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 128,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Spinetoram 120 g/l",
+   "formulation": "EC",
+   "dose": "50 ml",
+   "phi_days": "3",
+   "moa": "5",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 128,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Flubendiamide %20",
+   "formulation": "WG",
+   "dose": "15 g",
+   "phi_days": "1",
+   "moa": "28",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 128,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Flubendiamide 222 g/l",
+   "formulation": "SC",
+   "dose": "30 ml",
+   "phi_days": "1",
+   "moa": "28",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 128,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "güvenli",
+   "active": "Indoxacarb %30",
+   "formulation": "WG",
+   "dose": "12.5 g",
+   "phi_days": "3",
+   "moa": "22A",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 128,
+   "classes": []
+  },
+  {
+   "topic": "Domates güvesi",
+   "category": "kontrollü",
+   "active": "%35 Chlorantraniliprole",
+   "formulation": "WG",
+   "dose": "10 g",
+   "phi_days": "1",
+   "moa": "28",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 128,
+   "classes": []
+  },
+  {
+   "topic": "Yeşil Kurt",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis kurstaki EG 2348 24.000 UI / mg",
+   "formulation": "SC",
+   "dose": "300 ml",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 130,
+   "classes": []
+  },
+  {
+   "topic": "Yeşil Kurt",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis subsp kurstaki ABTS-351 ırkı 32000 CLU/mg",
+   "formulation": "WG",
+   "dose": "100 g",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 130,
+   "classes": []
+  },
+  {
+   "topic": "Yeşil Kurt",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis var. kurstaki strain PB-54 16000 IU/mg",
+   "formulation": "SC",
+   "dose": "200 ml/da",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 130,
+   "classes": []
+  },
+  {
+   "topic": "Yeşil Kurt",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis var. kurstaki 16000 IU/mg",
+   "formulation": "WP",
+   "dose": "200 g",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 130,
+   "classes": []
+  },
+  {
+   "topic": "Yeşil Kurt",
+   "category": "güvenli",
+   "active": "Bacillus thuringiensis var. kurstaki (serotype H3a 3b 3c) 1x 10 8 CFU /g",
+   "formulation": "WG",
+   "dose": "100 g",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 130,
+   "classes": []
+  },
+  {
+   "topic": "Domates pas akarı ve Çay akarı",
+   "category": "güvenli",
+   "active": "Pyridaben %20",
+   "formulation": "WP",
+   "dose": "75 g (domates)",
+   "phi_days": "3",
+   "moa": "21",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 131,
+   "classes": []
+  },
+  {
+   "topic": "Domates pas akarı ve Çay akarı",
+   "category": "güvenli",
+   "active": "Terpenoid blend QRD 460,152,3 g/l",
+   "formulation": "EC",
+   "dose": "500 ml (domates, biber)",
+   "phi_days": "",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 131,
+   "classes": []
+  },
+  {
+   "topic": "Kök-ur nematodları",
+   "category": "güvenli",
+   "active": "Dazomet %97",
+   "formulation": "",
+   "dose": "40-50 kg/da",
+   "phi_days": "-",
+   "moa": "1A;Z",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 132,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Fenhexamid %50",
+   "formulation": "WP",
+   "dose": "100 g (domates)",
+   "phi_days": "5",
+   "moa": "17",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 133,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Fenhexamid 500 g/l",
+   "formulation": "SC",
+   "dose": "100 ml (domates)",
+   "phi_days": "5",
+   "moa": "17",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 133,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Pyrimethanil 300 g/l",
+   "formulation": "SC",
+   "dose": "125 ml (domates)",
+   "phi_days": "14",
+   "moa": "9",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 133,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Fluazinam 500 g/l",
+   "formulation": "SC",
+   "dose": "75 ml (domates)",
+   "phi_days": "7",
+   "moa": "29",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 133,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Fluazinam 375 g/l + Azoxystrobin150 g/l",
+   "formulation": "SC",
+   "dose": "75 ml (domates-sera)",
+   "phi_days": "3",
+   "moa": "29;11",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 133,
+   "classes": []
+  },
+  {
+   "topic": "Kurşuni Küf",
+   "category": "güvenli",
+   "active": "Fenpyrazamine %50",
+   "formulation": "WG",
+   "dose": "80 g (domates)",
+   "phi_days": "1",
+   "moa": "17",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 133,
+   "classes": []
+  },
+  {
+   "topic": "Domates Mildiyösü",
+   "category": "güvenli",
+   "active": "Azoxystrobin 250 g/l",
+   "formulation": "SC",
+   "dose": "75 ml",
+   "phi_days": "3",
+   "moa": "11",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 134,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyösü",
+   "category": "güvenli",
+   "active": "Fosetyl-Al %80",
+   "formulation": "WP-WG",
+   "dose": "250 g",
+   "phi_days": "7",
+   "moa": "33",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 134,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyösü",
+   "category": "güvenli",
+   "active": "Metalaxyl-M 480 g/l",
+   "formulation": "EC",
+   "dose": "120 ml (domates)",
+   "phi_days": "3",
+   "moa": "4",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 134,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyösü",
+   "category": "güvenli",
+   "active": "Propamocarb-HCI 722 g/l",
+   "formulation": "SL",
+   "dose": "250 ml (domates)",
+   "phi_days": "3",
+   "moa": "28",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 134,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyösü",
+   "category": "güvenli",
+   "active": "Cymoxanil %45,6+ Trifloxystrobin %15",
+   "formulation": "WG",
+   "dose": "50 g (domates)",
+   "phi_days": "3",
+   "moa": "27;11",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 134,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyösü",
+   "category": "güvenli",
+   "active": "Ametoctradin 300 g/l + Dimethomorph 225 g/l",
+   "formulation": "SC",
+   "dose": "80 ml ( domates)",
+   "phi_days": "1",
+   "moa": "45;40",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 134,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyösü",
+   "category": "güvenli",
+   "active": "Fosforoz asit 300 g/L + Ametoctradin 75 g/L",
+   "formulation": "SC",
+   "dose": "320 ml (domates-sera)",
+   "phi_days": "1",
+   "moa": "-:45",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 134,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domates Mildiyösü",
+   "category": "kontrollü",
+   "active": "%30 Fluazinam+ %20 Cymoxanil",
+   "formulation": "WG",
+   "dose": "75 g",
+   "phi_days": "1",
+   "moa": "29;27",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 134,
+   "classes": [
+    "late_blight"
+   ]
+  },
+  {
+   "topic": "Domateste Yaprak Küfü",
+   "category": "güvenli",
+   "active": "Tebuconazole 250 g/l",
+   "formulation": "EC",
+   "dose": "50 ml",
+   "phi_days": "7",
+   "moa": "3",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 136,
+   "classes": [
+    "leaf_mold"
+   ]
+  },
+  {
+   "topic": "Domateste ve Patlıcanda Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Azoxystrobin 250 g/l",
+   "formulation": "SC",
+   "dose": "75 ml",
+   "phi_days": "3",
+   "moa": "11",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 137,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste ve Patlıcanda Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Tebuconazole %25",
+   "formulation": "WP",
+   "dose": "50 g (domates)",
+   "phi_days": "7",
+   "moa": "3",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 137,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste ve Patlıcanda Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Tebuconazole 250 g/l",
+   "formulation": "EC",
+   "dose": "50 ml (domates)",
+   "phi_days": "7",
+   "moa": "3",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 137,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste ve Patlıcanda Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Bacillus subtilis QST 713 ırkı %1,34",
+   "formulation": "SC",
+   "dose": "1400 ml/da (domates)",
+   "phi_days": "-",
+   "moa": "-",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 137,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste ve Patlıcanda Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "Fluazinam 375 g/l + Azoxystrobin150 g/l",
+   "formulation": "SC",
+   "dose": "50 ml (domates-sera)",
+   "phi_days": "3",
+   "moa": "29;11",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 137,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste ve Patlıcanda Erken Yaprak Yanıklığı",
+   "category": "güvenli",
+   "active": "200 g/l Tebuconazole + 120 g/l Azoxystrobin",
+   "formulation": "SC",
+   "dose": "100 ml (domates)",
+   "phi_days": "3",
+   "moa": "11;3",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 137,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Domateste ve Patlıcanda Erken Yaprak Yanıklığı",
+   "category": "kontrollü",
+   "active": "500 g/l Imazalil",
+   "formulation": "EC",
+   "dose": "30 ml",
+   "phi_days": "3",
+   "moa": "3",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 137,
+   "classes": [
+    "early_blight"
+   ]
+  },
+  {
+   "topic": "Toprak Kökenli Hastalıkların",
+   "category": "güvenli",
+   "active": "Hymexazole 360 g/l",
+   "formulation": "SC",
+   "dose": "150 ml (3 l/m 2 mahlül domates fidelik",
+   "phi_days": "7",
+   "moa": "32",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 139,
+   "classes": []
+  },
+  {
+   "topic": "Toprak Kökenli Hastalıkların",
+   "category": "güvenli",
+   "active": "Hymexazole 360 g/l",
+   "formulation": "SC",
+   "dose": "500 ml/da biber",
+   "phi_days": "3",
+   "moa": "32",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 139,
+   "classes": []
+  },
+  {
+   "topic": "Toprak Kökenli Hastalıkların",
+   "category": "güvenli",
+   "active": "Thiram %80",
+   "formulation": "WP",
+   "dose": "200 g/100 kg tohum",
+   "phi_days": "-",
+   "moa": "M3",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 139,
+   "classes": []
+  },
+  {
+   "topic": "Toprak Kökenli Hastalıkların",
+   "category": "güvenli",
+   "active": "Fosforoz asit 300 g/L + Ametoctradin 75 g/L",
+   "formulation": "SC",
+   "dose": "400 ml (domates-biber)",
+   "phi_days": "1",
+   "moa": "-:45",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 139,
+   "classes": []
+  },
+  {
+   "topic": "Toprak Kökenli Hastalıkların",
+   "category": "güvenli",
+   "active": "Propamocarb hydrochloride 400 gr /l+ Cymoxanil 50 gr/l",
+   "formulation": "SC",
+   "dose": "4ml/ m 2 (domates, sera)",
+   "phi_days": "-",
+   "moa": "28;27",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 139,
+   "classes": []
+  },
+  {
+   "topic": "Toprak Kökenli Hastalıkların",
+   "category": "güvenli",
+   "active": "Fluazinam 375 g/l + Azoxystrobin150 g/l",
+   "formulation": "SC",
+   "dose": "200 ml (domates)",
+   "phi_days": "3",
+   "moa": "29;11",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 139,
+   "classes": []
+  },
+  {
+   "topic": "Toprak Kökenli Hastalıkların",
+   "category": "güvenli",
+   "active": "Azoxystrobin 75 g/l + Metalaxyl-m 37,5+ Fludioxonil12,5 g/l",
+   "formulation": "FS",
+   "dose": "250 ml (hıyar, domates, biber)",
+   "phi_days": "10",
+   "moa": "11; 4; 12",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 139,
+   "classes": []
+  },
+  {
+   "topic": "Toprak Kökenli Hastalıkların",
+   "category": "güvenli",
+   "active": "25 g/l Fludioxonil + 10 g/l Metalaxyl-m",
+   "formulation": "FS",
+   "dose": "500 ml/da",
+   "phi_days": "10",
+   "moa": "12;4",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 139,
+   "classes": []
+  },
+  {
+   "topic": "Domateste Bakteriyel Leke",
+   "category": "güvenli",
+   "active": "Bakır oksiklorid %50",
+   "formulation": "WP",
+   "dose": "300-400 g",
+   "phi_days": "14",
+   "moa": "M1",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 140,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Leke",
+   "category": "güvenli",
+   "active": "Bakır tuzları 21%",
+   "formulation": "",
+   "dose": "300 g",
+   "phi_days": "7",
+   "moa": "M1",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 140,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek",
+   "category": "güvenli",
+   "active": "Bakır oksiklorid %50",
+   "formulation": "WP",
+   "dose": "300-400 g",
+   "phi_days": "14",
+   "moa": "M1",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 141,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek",
+   "category": "güvenli",
+   "active": "Bakır hidroksit %50",
+   "formulation": "WP/WG",
+   "dose": "250g/da",
+   "phi_days": "7",
+   "moa": "M1",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 141,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek",
+   "category": "güvenli",
+   "active": "Bakır tuzları % 21",
+   "formulation": "WG",
+   "dose": "300 g",
+   "phi_days": "7",
+   "moa": "M1",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 141,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek",
+   "category": "güvenli",
+   "active": "Yağ ve rosin asitlerinin bakır tuzları 51.4 g/l",
+   "formulation": "EC",
+   "dose": "200ml/da",
+   "phi_days": "7",
+   "moa": "M1",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 141,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek",
+   "category": "güvenli",
+   "active": "Mancozeb 75",
+   "formulation": "WG",
+   "dose": "200 g",
+   "phi_days": "14",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 141,
+   "classes": [
+    "bacterial_spot"
+   ]
+  },
+  {
+   "topic": "Domateste Bakteriyel Benek",
+   "category": "güvenli",
+   "active": "Tea tree oil 222,5 g",
+   "formulation": "",
+   "dose": "200 ml",
+   "phi_days": "",
+   "moa": "",
+   "source": "Örtüaltı Entegre Mücadele Teknik Talimatı",
+   "page": 141,
+   "classes": [
+    "bacterial_spot"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "topic": "Beyazsinek",
+   "note": "Açık alanda domates yetiştiriciliğinde bu zararlı için ruhsatlı bitki koruma ürünü bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": [
+    "yellow_leaf_curl_virus"
+   ]
+  },
+  {
+   "topic": "Yaprak galerisineği",
+   "note": "Açık alanda domates yetiştiriciliğinde bu zararlı için ruhsatlı bitki koruma ürünü bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": []
+  },
+  {
+   "topic": "Thripsler",
+   "note": "Açık alanda domates yetiştiriciliğinde bu zararlı için ruhsatlı bitki koruma ürünü bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 121,
+   "classes": []
+  },
+  {
+   "topic": "Pis kokulu yeşil böcek",
+   "note": "Açık alanda domates yetiştiriciliğinde bu zararlı için ruhsatlı bitki koruma ürünü bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Sarı çayakarı",
+   "note": "Açık alanda domates yetiştiriciliğinde bu zararlı için ruhsatlı bitki koruma ürünü bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Tohum sineği",
+   "note": "Açık alanda domates yetiştiriciliğinde bu zararlı için ruhsatlı bitki koruma ürünü bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Danaburnu",
+   "note": "Açık alanda domates yetiştiriciliğinde bu zararlı için ruhsatlı bitki koruma ürünü bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Bozkurt",
+   "note": "Entegre Mücadele Programına uygun tarım ilacı bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  },
+  {
+   "topic": "Domates pasakarı",
+   "note": "Açık alanda domates yetiştiriciliğinde bu zararlı için ruhsatlı bitki koruma ürünü bulunmamaktadır.",
+   "source": "Açık Alan Domates Entegre Mücadele Teknik Talimatı",
+   "page": 122,
+   "classes": []
+  }
+ ]
+}

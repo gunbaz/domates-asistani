@@ -1,0 +1,322 @@
+{
+ "args": {
+  "model": "efficientnet_b0",
+  "epochs": "4",
+  "batch": "64",
+  "lr": "0.001",
+  "img": "224",
+  "workers": "6",
+  "pd_share": "0.3",
+  "folds": "None",
+  "max_steps": "0",
+  "no_final": "False",
+  "baseline": "/Volumes/PortableSSD/bitki/models/tomato_efficientnet_b0.pt"
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "n_field": 148,
+   "field": {
+    "acc": 0.6216216216216216,
+    "top3": 0.8648648648648649,
+    "macro_f1": 0.6005913838002335
+   },
+   "field_baseline": {
+    "acc": 0.31756756756756754,
+    "top3": 0.6148648648648649,
+    "macro_f1": 0.22747399435042454
+   },
+   "lab_test_acc": 0.9871559633027523
+  },
+  {
+   "fold": 1,
+   "n_field": 148,
+   "field": {
+    "acc": 0.6013513513513513,
+    "top3": 0.8445945945945946,
+    "macro_f1": 0.5491524741274456
+   },
+   "field_baseline": {
+    "acc": 0.3310810810810811,
+    "top3": 0.581081081081081,
+    "macro_f1": 0.217230008053244
+   },
+   "lab_test_acc": 0.9823853211009175
+  },
+  {
+   "fold": 2,
+   "n_field": 148,
+   "field": {
+    "acc": 0.5202702702702703,
+    "top3": 0.8040540540540541,
+    "macro_f1": 0.5047503172503173
+   },
+   "field_baseline": {
+    "acc": 0.28378378378378377,
+    "top3": 0.5878378378378378,
+    "macro_f1": 0.18523809523809526
+   },
+   "lab_test_acc": 0.9845871559633027
+  },
+  {
+   "fold": 3,
+   "n_field": 148,
+   "field": {
+    "acc": 0.6013513513513513,
+    "top3": 0.8783783783783784,
+    "macro_f1": 0.5997285593180951
+   },
+   "field_baseline": {
+    "acc": 0.34459459459459457,
+    "top3": 0.6081081081081081,
+    "macro_f1": 0.2216828065243177
+   },
+   "lab_test_acc": 0.9834862385321101
+  },
+  {
+   "fold": 4,
+   "n_field": 148,
+   "field": {
+    "acc": 0.6486486486486487,
+    "top3": 0.8851351351351351,
+    "macro_f1": 0.625030135771468
+   },
+   "field_baseline": {
+    "acc": 0.3108108108108108,
+    "top3": 0.6283783783783784,
+    "macro_f1": 0.22224778844344062
+   },
+   "lab_test_acc": 0.9864220183486239
+  }
+ ],
+ "thresholds": [
+  {
+   "threshold": 0.4,
+   "coverage": 0.8378378378378378,
+   "accuracy_when_confident": 0.6548387096774193
+  },
+  {
+   "threshold": 0.5,
+   "coverage": 0.6959459459459459,
+   "accuracy_when_confident": 0.7067961165048544
+  },
+  {
+   "threshold": 0.6,
+   "coverage": 0.5972972972972973,
+   "accuracy_when_confident": 0.7375565610859729
+  },
+  {
+   "threshold": 0.7,
+   "coverage": 0.4851351351351351,
+   "accuracy_when_confident": 0.7771587743732591
+  },
+  {
+   "threshold": 0.8,
+   "coverage": 0.34459459459459457,
+   "accuracy_when_confident": 0.8313725490196079
+  }
+ ],
+ "pooled_report": {
+  "bacterial_spot": {
+   "precision": 0.4444444444444444,
+   "recall": 0.3302752293577982,
+   "f1-score": 0.37894736842105264,
+   "support": 109.0
+  },
+  "early_blight": {
+   "precision": 0.5252525252525253,
+   "recall": 0.5909090909090909,
+   "f1-score": 0.5561497326203209,
+   "support": 88.0
+  },
+  "late_blight": {
+   "precision": 0.7787610619469026,
+   "recall": 0.7927927927927928,
+   "f1-score": 0.7857142857142857,
+   "support": 111.0
+  },
+  "leaf_mold": {
+   "precision": 0.5060240963855421,
+   "recall": 0.46153846153846156,
+   "f1-score": 0.4827586206896552,
+   "support": 91.0
+  },
+  "septoria_leaf_spot": {
+   "precision": 0.6303030303030303,
+   "recall": 0.697986577181208,
+   "f1-score": 0.6624203821656051,
+   "support": 149.0
+  },
+  "yellow_leaf_curl_virus": {
+   "precision": 0.7126436781609196,
+   "recall": 0.8266666666666667,
+   "f1-score": 0.7654320987654321,
+   "support": 75.0
+  },
+  "mosaic_virus": {
+   "precision": 0.45714285714285713,
+   "recall": 0.2962962962962963,
+   "f1-score": 0.3595505617977528,
+   "support": 54.0
+  },
+  "healthy": {
+   "precision": 0.581081081081081,
+   "recall": 0.6825396825396826,
+   "f1-score": 0.6277372262773723,
+   "support": 63.0
+  },
+  "micro avg": {
+   "precision": 0.6010854816824966,
+   "recall": 0.5986486486486486,
+   "f1-score": 0.5998645903859174,
+   "support": 740.0
+  },
+  "macro avg": {
+   "precision": 0.5794565968396628,
+   "recall": 0.5848755996602497,
+   "f1-score": 0.5773387845564346,
+   "support": 740.0
+  },
+  "weighted avg": {
+   "precision": 0.5889386311958109,
+   "recall": 0.5986486486486486,
+   "f1-score": 0.5898148375245446,
+   "support": 740.0
+  }
+ },
+ "pooled_baseline_acc": 0.31756756756756754,
+ "confusion": [
+  [
+   36,
+   15,
+   7,
+   9,
+   30,
+   0,
+   1,
+   2,
+   2,
+   7
+  ],
+  [
+   9,
+   52,
+   4,
+   5,
+   17,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   9,
+   88,
+   5,
+   4,
+   0,
+   0,
+   0,
+   1,
+   4
+  ],
+  [
+   7,
+   5,
+   12,
+   42,
+   8,
+   0,
+   0,
+   5,
+   6,
+   6
+  ],
+  [
+   25,
+   15,
+   0,
+   3,
+   104,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   1,
+   0,
+   5,
+   0,
+   0,
+   0,
+   62,
+   4,
+   2
+  ],
+  [
+   2,
+   1,
+   0,
+   10,
+   0,
+   0,
+   0,
+   14,
+   16,
+   11
+  ],
+  [
+   1,
+   1,
+   2,
+   4,
+   2,
+   1,
+   0,
+   4,
+   5,
+   43
+  ]
+ ],
+ "classes": [
+  "bacterial_spot",
+  "early_blight",
+  "late_blight",
+  "leaf_mold",
+  "septoria_leaf_spot",
+  "spider_mites",
+  "target_spot",
+  "yellow_leaf_curl_virus",
+  "mosaic_virus",
+  "healthy"
+ ]
+}

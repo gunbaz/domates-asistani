@@ -1,0 +1,26 @@
+fotoğraf=746 atlanan=0
+TARLA  top1_acc=0.3164  top3_acc=0.6005  macro_f1=0.1905
+                        precision    recall  f1-score   support
+
+        bacterial_spot     0.3333    0.0091    0.0177       110
+          early_blight     0.2263    0.7045    0.3425        88
+           late_blight     0.2948    0.7117    0.4169       111
+             leaf_mold     0.3636    0.0440    0.0784        91
+    septoria_leaf_spot     0.4452    0.4570    0.4510       151
+          spider_mites     0.0000    0.0000    0.0000         2
+yellow_leaf_curl_virus     0.6667    0.2632    0.3774        76
+          mosaic_virus     0.0000    0.0000    0.0000        54
+               healthy     0.5000    0.0159    0.0308        63
+
+             micro avg     0.3168    0.3164    0.3166       746
+             macro avg     0.3144    0.2450    0.1905       746
+          weighted avg     0.3643    0.3164    0.2469       746
+
+Güven eşiği analizi (eşiğin altındakilere 'emin değilim' denirse):
+  eşik 0.4: cevap verilen oran=81.23%  bu cevapların doğruluğu=34.32%
+  eşik 0.5: cevap verilen oran=64.88%  bu cevapların doğruluğu=36.98%
+  eşik 0.6: cevap verilen oran=50.00%  bu cevapların doğruluğu=38.61%
+  eşik 0.7: cevap verilen oran=33.38%  bu cevapların doğruluğu=43.37%
+  eşik 0.8: cevap verilen oran=18.23%  bu cevapların doğruluğu=50.00%
+
+Tahmin dağılımı: {'bacterial_spot': 3, 'early_blight': 274, 'late_blight': 268, 'leaf_mold': 11, 'septoria_leaf_spot': 155, 'target_spot': 1, 'yellow_leaf_curl_virus': 30, 'mosaic_virus': 2, 'healthy': 2}

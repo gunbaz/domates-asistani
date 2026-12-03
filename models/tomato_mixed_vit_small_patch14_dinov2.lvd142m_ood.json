@@ -1,0 +1,16 @@
+{
+ "k": 5,
+ "threshold": 0.6421799659729004,
+ "threshold_lab": 0.9030731320381165,
+ "threshold_field": 0.6421799659729004,
+ "tpr_target": 0.95,
+ "bank_size": 13452,
+ "neg_margin": -0.028895100578665733,
+ "neg_margin_lab": 0.0483417883515358,
+ "neg_margin_field": -0.028895100578665733,
+ "neg_size": 3573,
+ "neg_sources": [
+  "neg_pv",
+  "neg_plantdoc_train"
+ ]
+}

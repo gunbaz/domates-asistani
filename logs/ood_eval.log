@@ -1,0 +1,7 @@
+Domates yaprağı kabul oranı: {'lab_knn': 1.0, 'field_knn': 0.949, 'lab_knn_neg': 1.0, 'field_knn_neg': 0.911}
+(AUROC sütunları laboratuvar test setine göre; MSP = en yüksek softmax olasılığı, 'fark' = domates - negatif)
+
+set                                    n | AUROC MSP AUROC kNN AUROC fark | geçen kNN geçen kNN+neg
+yakın: pv_pepper_potato              600 |     0.866     0.950      0.895 |     0.990         0.777
+yakın: plantdoc_other                167 |     0.848     0.985      0.998 |     0.880         0.263
+uzak: val                            600 |     0.984     1.000      0.987 |     0.080         0.077

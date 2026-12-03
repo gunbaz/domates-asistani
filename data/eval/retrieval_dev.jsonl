@@ -1,0 +1,24 @@
+{"q": "Yapraklarda yağ lekesi gibi koyu lekeler var, alt yüzünde beyaz küf oluşuyor, ne yapmalıyım?", "target": "late_blight", "type": "belirti"}
+{"q": "Yağmurlu havalardan sonra domates yaprakları ve meyveleri kararıp çürüyor", "target": "late_blight", "type": "belirti"}
+{"q": "Mildiyöye karşı domateste hangi ilaçlar kullanılır?", "target": "late_blight", "type": "ad"}
+{"q": "Mildiyö ilacından sonra hasat için kaç gün beklemeliyim?", "target": "late_blight", "type": "ad"}
+{"q": "Alt yapraklarda iç içe halkalı kahverengi lekeler var", "target": "early_blight", "type": "belirti"}
+{"q": "Yaşlı yapraklarda hedef tahtası gibi lekeler çıktı, yapraklar sararıp dökülüyor", "target": "early_blight", "type": "belirti"}
+{"q": "Domateste alternaria için ilaçlamaya ne zaman başlanır?", "target": "early_blight", "type": "ad"}
+{"q": "Serada domates yapraklarının üstünde sarı lekeler, altında kadifemsi zeytin yeşili küf var", "target": "leaf_mold", "type": "belirti"}
+{"q": "Örtüaltında yaprak küfü ile nasıl mücadele ederim?", "target": "leaf_mold", "type": "ad"}
+{"q": "Yapraklarda ortası gri kenarı koyu çok sayıda küçük yuvarlak leke var, içinde siyah noktacıklar görünüyor", "target": "septoria_leaf_spot", "type": "belirti"}
+{"q": "Septorya yaprak lekesine karşı ne yapmalıyım?", "target": "septoria_leaf_spot", "type": "ad"}
+{"q": "Yapraklarda ve meyvede küçük siyah kabarık bakteriyel lekeler var", "target": "bacterial_spot", "type": "belirti"}
+{"q": "Domateste bakteriyel leke hastalığına bakırlı ilaç kullanılır mı?", "target": "bacterial_spot", "type": "ad"}
+{"q": "Yapraklar sararıp bronzlaştı, altında ince ağlar ve minik kırmızı canlılar var", "target": "spider_mites", "type": "belirti"}
+{"q": "Kırmızı örümcek için ilaçlama eşiği nedir?", "target": "spider_mites", "type": "ad"}
+{"q": "Domateste kırmızı örümceğin doğal düşmanları nelerdir?", "target": "spider_mites", "type": "ad"}
+{"q": "Yapraklar küçülüp yukarı doğru kaşık gibi kıvrıldı, kenarları sarardı, bitki bodur kaldı", "target": "yellow_leaf_curl_virus", "type": "belirti"}
+{"q": "Beyazsinekle nasıl mücadele ederim, virüs taşıyor mu?", "target": "yellow_leaf_curl_virus", "type": "ad"}
+{"q": "Sarı yaprak kıvırcıklık virüsünün ilacı var mı?", "target": "yellow_leaf_curl_virus", "type": "ad"}
+{"q": "Yapraklarda açık ve koyu yeşil alacalı desen var, yapraklar şekilsizleşti", "target": "mosaic_virus", "type": "belirti"}
+{"q": "Mozaik virüsü tohumla ya da elle bulaşır mı?", "target": "mosaic_virus", "type": "ad"}
+{"q": "Meyvelerde ve yapraklarda galeri açan küçük bir tırtıl var, feromon tuzağı işe yarar mı?", "target": "tuta_absoluta", "type": "belirti"}
+{"q": "Domates güvesi için dekara kaç feromon tuzağı asılır?", "target": "tuta_absoluta", "type": "ad"}
+{"q": "Meyveyi delip içine giren yeşil tırtıl için ne yapılır?", "target": "helicoverpa", "type": "belirti"}

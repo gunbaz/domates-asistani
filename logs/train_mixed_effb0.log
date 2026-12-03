@@ -1,0 +1,72 @@
+
+=== Kat 0 ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+   epoch 1/4 loss=1.550 acc=0.6601 (124 sn)
+   epoch 2/4 loss=0.790 acc=0.9023 (101 sn)
+   epoch 3/4 loss=0.670 acc=0.9486 (118 sn)
+   epoch 4/4 loss=0.632 acc=0.9622 (102 sn)
+   TARLA yeni=0.6216 (top3 0.8649, F1 0.6006)  | ilk model=0.3176  | LAB test=0.9872
+
+=== Kat 1 ===
+   epoch 1/4 loss=1.597 acc=0.6387 (125 sn)
+   epoch 2/4 loss=0.811 acc=0.8909 (102 sn)
+   epoch 3/4 loss=0.687 acc=0.9406 (102 sn)
+   epoch 4/4 loss=0.639 acc=0.9614 (99 sn)
+   TARLA yeni=0.6014 (top3 0.8446, F1 0.5492)  | ilk model=0.3311  | LAB test=0.9824
+
+=== Kat 2 ===
+   epoch 1/4 loss=1.554 acc=0.6495 (123 sn)
+   epoch 2/4 loss=0.805 acc=0.8897 (99 sn)
+   epoch 3/4 loss=0.682 acc=0.9425 (99 sn)
+   epoch 4/4 loss=0.638 acc=0.9609 (99 sn)
+   TARLA yeni=0.5203 (top3 0.8041, F1 0.5048)  | ilk model=0.2838  | LAB test=0.9846
+
+=== Kat 3 ===
+   epoch 1/4 loss=1.587 acc=0.6366 (124 sn)
+   epoch 2/4 loss=0.810 acc=0.8892 (100 sn)
+   epoch 3/4 loss=0.678 acc=0.9455 (99 sn)
+   epoch 4/4 loss=0.641 acc=0.9580 (99 sn)
+   TARLA yeni=0.6014 (top3 0.8784, F1 0.5997)  | ilk model=0.3446  | LAB test=0.9835
+
+=== Kat 4 ===
+   epoch 1/4 loss=1.563 acc=0.6432 (123 sn)
+   epoch 2/4 loss=0.809 acc=0.8892 (99 sn)
+   epoch 3/4 loss=0.687 acc=0.9413 (99 sn)
+   epoch 4/4 loss=0.640 acc=0.9599 (99 sn)
+   TARLA yeni=0.6486 (top3 0.8851, F1 0.6250)  | ilk model=0.3108  | LAB test=0.9864
+
+===== ÖZET (katların ortalaması ± std) =====
+Tarla doğruluk   yeni: 0.5986 ± 0.0429   ilk model: 0.3176 ± 0.0205
+Tarla top-3      yeni: 0.8554 ± 0.0292   ilk model: 0.6041 ± 0.0174
+Tarla macro F1   yeni: 0.5759 ± 0.0433   ilk model: 0.2148 ± 0.0151
+Laboratuvar test doğruluğu (yeni): 0.9848 ± 0.0018
+
+Tüm katlar birleşik (her tarla fotoğrafı bir kez tahmin edildi):
+                        precision    recall  f1-score   support
+
+        bacterial_spot     0.4444    0.3303    0.3789       109
+          early_blight     0.5253    0.5909    0.5561        88
+           late_blight     0.7788    0.7928    0.7857       111
+             leaf_mold     0.5060    0.4615    0.4828        91
+    septoria_leaf_spot     0.6303    0.6980    0.6624       149
+yellow_leaf_curl_virus     0.7126    0.8267    0.7654        75
+          mosaic_virus     0.4571    0.2963    0.3596        54
+               healthy     0.5811    0.6825    0.6277        63
+
+             micro avg     0.6011    0.5986    0.5999       740
+             macro avg     0.5795    0.5849    0.5773       740
+          weighted avg     0.5889    0.5986    0.5898       740
+
+Güven eşiği analizi:
+  eşik 0.4: cevap verilen oran=83.78%  bu cevapların doğruluğu=65.48%
+  eşik 0.5: cevap verilen oran=69.59%  bu cevapların doğruluğu=70.68%
+  eşik 0.6: cevap verilen oran=59.73%  bu cevapların doğruluğu=73.76%
+  eşik 0.7: cevap verilen oran=48.51%  bu cevapların doğruluğu=77.72%
+  eşik 0.8: cevap verilen oran=34.46%  bu cevapların doğruluğu=83.14%
+
+=== Son model: PlantVillage + tüm PlantDoc ===
+   epoch 1/4 loss=1.558 acc=0.6469 (123 sn)
+   epoch 2/4 loss=0.819 acc=0.8831 (99 sn)
+   epoch 3/4 loss=0.705 acc=0.9313 (99 sn)
+   epoch 4/4 loss=0.644 acc=0.9588 (99 sn)
+kaydedildi: models/tomato_mixed_efficientnet_b0.pt

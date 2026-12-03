@@ -1,0 +1,56 @@
+{
+ "config": {
+  "k": 5,
+  "threshold": 0.6421799659729004,
+  "threshold_lab": 0.9030731320381165,
+  "threshold_field": 0.6421799659729004,
+  "tpr_target": 0.95,
+  "bank_size": 13452,
+  "neg_margin": -0.028895100578665733,
+  "neg_margin_lab": 0.0483417883515358,
+  "neg_margin_field": -0.028895100578665733,
+  "neg_size": 3573,
+  "neg_sources": [
+   "neg_pv",
+   "neg_plantdoc_train"
+  ]
+ },
+ "id_accept": {
+  "lab_knn": 1.0,
+  "field_knn": 0.9487870619946092,
+  "lab_knn_neg": 1.0,
+  "field_knn_neg": 0.9110512129380054
+ },
+ "rows": [
+  {
+   "set": "yakın: pv_pepper_potato",
+   "n": 600,
+   "auroc_msp": 0.8663896024464831,
+   "auroc_knn": 0.9495498470948013,
+   "fpr95_knn": 0.31166666666666665,
+   "pass_knn": 0.99,
+   "auroc_diff": 0.894765749235474,
+   "pass_knn_neg": 0.7766666666666666
+  },
+  {
+   "set": "yakın: plantdoc_other",
+   "n": 167,
+   "auroc_msp": 0.8478492556172059,
+   "auroc_knn": 0.9851672801186617,
+   "fpr95_knn": 0.08982035928143713,
+   "pass_knn": 0.8802395209580839,
+   "auroc_diff": 0.9983167609734659,
+   "pass_knn_neg": 0.2634730538922156
+  },
+  {
+   "set": "uzak: val",
+   "n": 600,
+   "auroc_msp": 0.9840862385321101,
+   "auroc_knn": 0.999902752293578,
+   "fpr95_knn": 0.0,
+   "pass_knn": 0.08,
+   "auroc_diff": 0.9873253822629968,
+   "pass_knn_neg": 0.07666666666666666
+  }
+ ]
+}

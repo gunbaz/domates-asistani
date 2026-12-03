@@ -1,0 +1,40 @@
+{"q": "Yapraklarda ıslak görünümlü büyük lekeler ve meyvede kahverengi sert alanlar oluştu, hava bir haftadır serin ve sisli", "target": "late_blight", "type": "belirti"}
+{"q": "Bitkilerin üst kısmı birkaç günde yanmış gibi oldu, yaprak altında sabah beyazlık görülüyor", "target": "late_blight", "type": "belirti"}
+{"q": "Mildiyö hastalığında ilaçlamadan sonra yağmur yağarsa ne yapmalıyım?", "target": "late_blight", "type": "ad"}
+{"q": "Domates mildiyösü patatesten bulaşır mı?", "target": "late_blight", "type": "ad"}
+{"q": "Yaşlı yapraklarda kenarları sarı haleli, içi halkalı kahverengi lekeler oluştu", "target": "early_blight", "type": "belirti"}
+{"q": "Lekeler alttan yukarıya doğru ilerliyor, lekelerde iç içe daireler var, yapraklar dökülüyor", "target": "early_blight", "type": "belirti"}
+{"q": "Erken yaprak yanıklığı hangi koşullarda yayılır?", "target": "early_blight", "type": "ad"}
+{"q": "Alternaria solani bitki artıklarında yaşar mı?", "target": "early_blight", "type": "ad"}
+{"q": "Seranın nemli köşesindeki bitkilerde yaprak altı zeytin yeşili küflü, üstü sarı lekeli", "target": "leaf_mold", "type": "belirti"}
+{"q": "Yaprak küfünde sera sıcaklığı ve nem nasıl ayarlanmalı?", "target": "leaf_mold", "type": "ad"}
+{"q": "Yaprakların her yerinde küçük yuvarlak lekeler var, ortaları gri ve içlerinde siyah noktalar", "target": "septoria_leaf_spot", "type": "belirti"}
+{"q": "Septorya hastalığında ekim nöbeti kaç yıl olmalı?", "target": "septoria_leaf_spot", "type": "ad"}
+{"q": "Yapraklarda koyu renkli küçük lekeler, meyvede yüzeyde kabarık pürüzlü siyah noktalar var", "target": "bacterial_spot", "type": "belirti"}
+{"q": "Bakteriyel lekede bakırlı ilaçların dikkat edilecek yanı nedir?", "target": "bacterial_spot", "type": "ad"}
+{"q": "Yapraklarda ince beneklenme ve solgun görünüm var, alt yüzde çok ince ağlar ve hareketli küçük noktalar", "target": "spider_mites", "type": "belirti"}
+{"q": "Kırmızı örümcek zararı hangi dönemde artar?", "target": "spider_mites", "type": "ad"}
+{"q": "Yeni yapraklar küçük ve yukarı kıvrık, kenarları sarı, bitki büyümeyi durdurdu", "target": "yellow_leaf_curl_virus", "type": "belirti"}
+{"q": "Sarı yaprak kıvırcıklık virüsü bulaşmış bitkiyi ne yapmalıyım?", "target": "yellow_leaf_curl_virus", "type": "ad"}
+{"q": "Yapraklarda koyu ve açık yeşil yamalar, yaprak ayası daralmış ve kırışık", "target": "mosaic_virus", "type": "belirti"}
+{"q": "Domates mozaik virüsüne dayanıklı çeşit var mı?", "target": "mosaic_virus", "type": "ad"}
+{"q": "Yapraklarda beyaz yarı saydam lekeler, içinde küçük larvalar var; meyvelerde de delikler", "target": "tuta_absoluta", "type": "belirti"}
+{"q": "Tuta absoluta için feromon tuzakları kaç günde bir kontrol edilir?", "target": "tuta_absoluta", "type": "ad"}
+{"q": "Meyvelerde büyük oyuklar ve içinde iri yeşil bir tırtıl var", "target": "helicoverpa", "type": "belirti"}
+{"q": "Yeşilkurt hangi bitkilerde de zarar yapar?", "target": "helicoverpa", "type": "ad"}
+{"q": "Sabahları yaprak altında beyaz-gri tüylü bir tabaka, yaprak üstünde düzensiz koyu lekeler büyüyor", "target": "late_blight", "type": "belirti"}
+{"q": "Meyve sapı yakınında koyu çökük halkalı leke var, yapraklarda da benzer halkalar", "target": "early_blight", "type": "belirti"}
+{"q": "Serada yaprakların alt tarafı kahverengi kadife gibi, havalandırma yapamıyorum", "target": "leaf_mold", "type": "belirti"}
+{"q": "Lekeler küçük ama çok sayıda, alt yapraklar sararıp tamamen kurudu, meyve sağlam", "target": "septoria_leaf_spot", "type": "belirti"}
+{"q": "Yağmurdan sonra yapraklarda siyah küçük lekeler çoğaldı, bazı lekelerin çevresi sarı", "target": "bacterial_spot", "type": "belirti"}
+{"q": "Yapraklar bronzlaşıp kuruyor, yaprak altında toz gibi kırmızımsı canlılar", "target": "spider_mites", "type": "belirti"}
+{"q": "Bitkiler bodur kaldı, yapraklar kaşık gibi kıvrık ve sararmış, çevrede çok beyaz sinek var", "target": "yellow_leaf_curl_virus", "type": "belirti"}
+{"q": "Yapraklarda alacalı desen ve şekil bozukluğu, meyvelerde düzensiz renklenme", "target": "mosaic_virus", "type": "belirti"}
+{"q": "Yaprakta tüneller açılmış, tünel içinde siyah pislikler, sürgün ucu kurumuş", "target": "tuta_absoluta", "type": "belirti"}
+{"q": "Olgunlaşmamış meyvelerde iri delikler ve kemirilmiş yerler, gece aktif tırtıllar", "target": "helicoverpa", "type": "belirti"}
+{"q": "Phytophthora infestans hangi nem ve sıcaklıkta enfeksiyon yapar?", "target": "late_blight", "type": "ad"}
+{"q": "Fulvia fulva sporları nasıl yayılır?", "target": "leaf_mold", "type": "ad"}
+{"q": "Tetranychus urticae ile biyolojik mücadele nasıl yapılır?", "target": "spider_mites", "type": "ad"}
+{"q": "Bemisia tabaci popülasyonu nasıl izlenir?", "target": "yellow_leaf_curl_virus", "type": "ad"}
+{"q": "Xanthomonas vesicatoria tohumda kaç yıl yaşar?", "target": "bacterial_spot", "type": "ad"}
+{"q": "Helicoverpa armigera larvası kaç dönem geçirir?", "target": "helicoverpa", "type": "ad"}

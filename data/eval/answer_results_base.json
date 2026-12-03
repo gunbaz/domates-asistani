@@ -1,0 +1,428 @@
+{
+ "mlx-community/gemma-3-1b-it-4bit": {
+  "summary": {
+   "number_faithfulness": 1.0,
+   "citation_rate": 0.0,
+   "invalid_citations": 0.0,
+   "template_echo": 0.0,
+   "seconds": 1.8,
+   "total_numbers": 61,
+   "total_unsupported": 0
+  },
+  "rows": [
+   {
+    "diag": "late_blight",
+    "question": "Hangi ilacı ne dozda kullanmalıyım, hasattan kaç gün önce kesmeliyim?",
+    "numbers": 9,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 3.2,
+    "answer": "**Olası sorun** (1-2 madde: bitkide bakılacak belirtiler)\n*   Bitkinin gövde, dalları ve meyvelerinde belirgin kahverengi lekeler görülebilir.\n*   Yapraklar üzerinde küçük, soluk yeşil ve sarımsı renkte lekeler görülebilir.\n*   Bitkinin yaprak altındaki misel örtüsü (konidiosporlar) rüzgar ve böcekler vasıtasıyla sağlam bitkilere taşınır.\n\n**Kontrol et** (2-4 madde: bitkide bakılacak belirtiler)\n*   Bitkinin yaprak altındaki misel örtüsü (konidiosporlar) rüzgar ve böcekler vasıtasıyla etrafa yayılarak sekonder enfeksiyonlara neden olur.\n*   Yapraklar üzerinde küçük, soluk yeşil ve sarımsı renkte olan lekeler daha sonra kahverengi ve siyah renge dönerler.\n\n**Hemen yapılacaklar** (3-6 madde: kültürel önlemler)\n*   Sıkı dikimden kaçınılmalıdır.\n*   Hastalıklı bitkiler seradan uzaklaştırılmalıdır.\n*   Bitkinin her yıl epidemi oluşturduğu yörelerde sırık domates yetiştiriciliği yapılmalıdır.\n*   Sırık domateslerin etrafında, sıralar hakim rüzgar yönünde olmalıdır.\n*   Bitkinin yapraklarını düzenli olarak toplayarak, bir araya getirmek için uygun bir yöntem uygulanmalıdır.\n\n**İlaçlama zamanı** (1-3 madde: ne zaman başlanır, nelere dikkat edilir)\n*   İlaçlamaya, hastalığın şiddeti, iklim koşulları ve ilacın etki süresi dikkate alınarak başlanmalıdır.\n*   İlaçlamadan sonraki 24 saat içinde ilacı yıkayacak bir yağış olması durumunda ilaçlama tekrarlanmalıdır.\n*   İlaçlamalara hastalığın şiddeti, iklim koşulları ve ilacın etki süresi dikkate alınarak devam edilmelidir.",
+    "sources": [
+     "ortualti_entegre.pdf s.43-45 | 6.2.2 Domates Mildiyösü [Phytophthora infestans (Mont. de Ba",
+     "acik_alan_domates_entegre.pdf s.22-24 | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B",
+     "ortualti_entegre.pdf s.43-45 | 6.2.2 Domates Mildiyösü [Phytophthora infestans (Mont. de Ba",
+     "acik_alan_domates_entegre.pdf s.22-24 | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B",
+     "acik_alan_domates_entegre.pdf s.22-24 | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B",
+     "acik_alan_domates_entegre.pdf s.22-24 | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B"
+    ]
+   },
+   {
+    "diag": "early_blight",
+    "question": "İlaçlamaya ne zaman başlamalıyım?",
+    "numbers": 8,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 0.8,
+    "answer": "**Olası sorun** (1-2 madde: teşhis, güven ve neden olduğu)\n**Kontrol et** (2-4 madde: bitkide bakılacak belirtiler)\n**Hemen yapılacaklar** (3-6 madde: kültürel önlemler)\n**İlaçlama zamanı** (1-3 madde: ne zaman başlanır, nelere dikkat edilir)",
+    "sources": [
+     "ortualti_entegre.pdf s.73-74 | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+     "acik_alan_domates_entegre.pdf s.25-26 | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s",
+     "acik_alan_domates_entegre.pdf s.25-26 | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s",
+     "ortualti_entegre.pdf s.73-74 | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+     "sebze_hastaliklari_zmtt.pdf s.78-78 | Patlıcangillerde Erken Yaprak Yanıklığı > 4.2.1 İlaçlama zam",
+     "acik_alan_domates_entegre.pdf s.25-26 | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s"
+    ]
+   },
+   {
+    "diag": "leaf_mold",
+    "question": "Serada bu hastalığı nasıl önlerim?",
+    "numbers": 0,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 1.8,
+    "answer": "**Olası sorun:** Hastalık yayılır (Fulvia fulvum)\n**Kontrol et:**\n- Seralarda iyi bir havalandırma yapılarak orantılı nem ve sıcaklığın düşürülmesi sağlanmalıdır.\n- Hastalıklı bitki artıkları yok edilmeli, T A G E M a S. YÜCEL\n- Seralarda iyi bir havalandırılma yapılarak orantılı nem ve sıcaklığın düşürülmesi sağlanmalıdır.\n\n**Hemen yapılacaklar:**\n- Üreticiye, seralarda iyi bir havalandırma yapılarak orantılı nem ve sıcaklığın düşürülmesi sağlanmalıdır.\n\n**İlaçlama zamanı:**\n- Üreticiye, hastalıklının ilerlediği takdirde ilaçlamaya başlanır.",
+    "sources": [
+     "ortualti_entegre.pdf s.72-73 | 7.2.4 Domates Yaprak Küfü [Fulvia fulva (Cooke) Cif. (=Clado",
+     "sebze_hastaliklari_zmtt.pdf s.12-13 | Domates Yaprak Küfü",
+     "ortualti_entegre.pdf s.72-73 | 7.2.4 Domates Yaprak Küfü [Fulvia fulva (Cooke) Cif. (=Clado",
+     "sebze_hastaliklari_zmtt.pdf s.13-13 | Domates Yaprak Küfü > 4.1 Kültürel Önlemler",
+     "sebze_hastaliklari_zmtt.pdf s.12-13 | Domates Yaprak Küfü",
+     "sebze_hastaliklari_zmtt.pdf s.13-13 | Domates Yaprak Küfü > 4.2.4 İlaçlama tekniği"
+    ]
+   },
+   {
+    "diag": "septoria_leaf_spot",
+    "question": "",
+    "numbers": 8,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 0.7,
+    "answer": "**Olası sorun** (1-2 madde: teşhis, güven ve neden olduğu)\n**Kontrol et** (2-4 madde: bitkide bakılacak belirtiler)\n**Hemen yapılacaklar** (3-6 madde: kültürel önlemler)\n**İlaçlama zamanı** (1-3 madde: ne zaman başlanır, nelere dikkat edilir)",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.60-60 | 7.2.5 Domateste septorya yaprak lekesi hastalığı [Septoria l",
+     "acik_alan_domates_entegre.pdf s.60-60 | 7.2.5 Domateste septorya yaprak lekesi hastalığı [Septoria l",
+     "acik_alan_domates_entegre.pdf s.60-60 | 7.2.5 Domateste septorya yaprak lekesi hastalığı [Septoria l",
+     "sebze_hastaliklari_zmtt.pdf s.88-89 | Sebzelerde Septorya Yaprak Lekesi",
+     "sebze_hastaliklari_zmtt.pdf s.88-89 | Sebzelerde Septorya Yaprak Lekesi",
+     "sebze_hastaliklari_zmtt.pdf s.89-89 | Sebzelerde Septorya Yaprak Lekesi > 4.1 Kültürel Önlemler"
+    ]
+   },
+   {
+    "diag": "bacterial_spot",
+    "question": "Bakırlı ilaç işe yarar mı?",
+    "numbers": 5,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 2.0,
+    "answer": "**Olası sorun:**\n\n- Bitkide görülen yapraklar üzerinde kuruma belirtisi (Şekil 61)\n- Yapraklar üzerinde hastalığın ilerlemesiyle kahverengimsi siyah renge dönüşen lekeler (Şekil 61)\n- Yapraklar üzerinde kuruma belirtisi (Şekil 61)\n\n**Kontrol et:**\n\n\n**Hemen yapılacaklar:**\n\n- Üreticiye sertifikalı tohum ve fideler kullanılmalı.\n- Hastalığın görüldüğü üretim alanlarında domates ve biber dışındaki bitkilerle en az 2 yıl süre ile ekim nöbeti uygulanmalı.\n-Üretim sezonu sonunda tüm bitki artıkları sökülerek imha edilmeli.\n-Dengeli bir gübreleme programı uygulanmalı, özellikle meyve bağlama döneminden önce aşırı gübrelemeden kaçınılmalı.\n-Bitkilerin ıslak olduğu zamanlarda serada çalışılmamalı.\n\n**İlaçlama zamanı:**\n\n- Üreticiye verilmiş ek 3'teki bitki koruma ürünleri ve dozları.",
+    "sources": [
+     "ortualti_entegre.pdf s.82-84 | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+     "acik_alan_domates_entegre.pdf s.67-69 | 7.2.8 Domateste bakteriyel leke [Xanthomonas vesicatoria Doi",
+     "acik_alan_domates_entegre.pdf s.67-69 | 7.2.8 Domateste bakteriyel leke [Xanthomonas vesicatoria Doi",
+     "acik_alan_domates_entegre.pdf s.67-69 | 7.2.8 Domateste bakteriyel leke [Xanthomonas vesicatoria Doi",
+     "ortualti_entegre.pdf s.82-84 | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+     "ortualti_entegre.pdf s.82-84 | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic"
+    ]
+   },
+   {
+    "diag": "spider_mites",
+    "question": "İlaçlama eşiği nedir, doğal düşmanları var mı?",
+    "numbers": 8,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 0.8,
+    "answer": "**Olası sorun** (1-2 madde: bitkide bakılacak belirtiler)\n**Kontrol et** (2-4 madde: bitkide bakılacak belirtiler)\n**Hemen yapılacaklar** (3-6 madde: bitkide bakılacak belirtiler)\n**İlaçlama zamanı** (1-3 madde: ne zaman başlanır, nelere dikkat edilir)",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),",
+     "ortualti_entegre.pdf s.30-33 | 6.1.5 Kırmızıörümcek [Tetranychus urticae Koch. (Acarina: Te",
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),",
+     "ortualti_entegre.pdf s.30-33 | 6.1.5 Kırmızıörümcek [Tetranychus urticae Koch. (Acarina: Te",
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),",
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),"
+    ]
+   },
+   {
+    "diag": "yellow_leaf_curl_virus",
+    "question": "Virüsün ilacı var mı, ne yapmalıyım?",
+    "numbers": 9,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 2.9,
+    "answer": "**Olası sorun** (1-2 madde: bitkide bakılacak belirtiler)\n- Yapraklar soluklaşma, yapraklar dallanır ve kırılır.\n- Meyve tutumu azalır.\n- Bitki soluncak, yapraklar da soluklaşır.\n\n**Kontrol et** (2-4 madde: bitkide bakılacak belirtiler)\n- Meyve tutumu azalır.\n\n**Hemen yapılacaklar** (3-6 madde: kültürel önlemler)\n- Hastalıklı bitkileri segera olarak uzaklaştırın ve imha edin.\n- Tarladaki beyazsinekleri (Bemicia tabaci) ve Sera beyazsineği (Trialeurodes) ile kontrol edin.\n- Domates sarı yaprak kıvırcıklık virüsünün görüldüğü yerlerde, doğal düşmanları koruyucu önlemler alın.\n- Hastalıklı bitkileri erken dönemde tespit etmek için “5. Örnekleme ve Kontrol Metotları” bölümünde anlatıldığı şekilde beyazsinek sayımları yapın.\n- Beyazsineklere karşı ilaçlı mücadele yaparken, göz önünde bulundurulması gereken mücadele eşiğini belirleyin.\n- Hastalıkla dayanıklı veya tolerant çeşitleri seçerek, vektör böceğin çıkış tarihinden farklı bir dönemde seraya şaşırtın.\n\n**İlaçlama zamanı** (1-3 madde: ne zaman başlanır, nelere dikkat edilir)\n- Hastalıklı bitkilerde erken dönemde tespit edildiğinde, segera olarak uzaklaştırın ve imha edin.",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.79-79 | 7.2.16 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow",
+     "ortualti_entegre.pdf s.86-86 | 7.2.12 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow",
+     "ortualti_entegre.pdf s.18-22 | 6.1.2 Tütün beyazsineği [Bemisia tabaci (Genn.)] ve Sera bey",
+     "acik_alan_domates_entegre.pdf s.30-33 | 7.1.3 Tütün beyazsineği [Bemisia tabaci (Genn.)] ve Sera bey",
+     "ortualti_entegre.pdf s.18-22 | 6.1.2 Tütün beyazsineği [Bemisia tabaci (Genn.)] ve Sera bey",
+     "ortualti_entegre.pdf s.86-86 | 7.2.12 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow"
+    ]
+   },
+   {
+    "diag": "mosaic_virus",
+    "question": "Nasıl bulaşır, hasta bitkileri ne yapayım?",
+    "numbers": 8,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 0.8,
+    "answer": "**Olası sorun** (1-2 madde: bitkide bakılacak belirtiler)\n**Kontrol et** (2-4 madde: bitkide bakılacak belirtiler)\n**Hemen yapılacaklar** (3-6 madde: kültürel önlemler)\n**İlaçlama zamanı** (1-3 madde: ne zaman başlanır, nelere dikkat edilir)",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.76-78 | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+     "acik_alan_domates_entegre.pdf s.76-78 | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+     "acik_alan_domates_entegre.pdf s.76-78 | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+     "ortualti_entegre.pdf s.86-87 | 7.2.13 Domates mozaik virüsü (Tomato mosaic virus-ToMV)",
+     "ortualti_entegre.pdf s.86-87 | 7.2.13 Domates mozaik virüsü (Tomato mosaic virus-ToMV)",
+     "acik_alan_domates_entegre.pdf s.76-78 | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM"
+    ]
+   },
+   {
+    "diag": null,
+    "question": "Domates güvesi için dekara kaç feromon tuzağı asmalıyım?",
+    "numbers": 6,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 1.6,
+    "answer": "**Olası sorun:** Bitkide bakılmayan belirtiler\n**Kontrol et:**\n*   Tuzaklarda su azaldığında ilave edilmelidir.\n*   Bitki büyüdükçe feromon yayıcı da yükseltilir.\n*   Seranın kenarlarında havalandırmadan kaynaklı feromon kaybını önlemek için feromon yayıcılar yerleştirilir.\n*   Tuzakların suyu kontrol edilerek su azaldığında ilave edilir.\n\n**Hemen yapılacaklar:**\n*   Tuzakların eşit aralıklarla yerleştirilerek feromon-su tuzağına çekilen erginlerin su içinde kalmaları sağlanmalıdır.\n*   Bitki büyüdükçe feromon yayıcı da yükseltilmelidir.\n\n**İlaçlama zamanı:**\n*   Her iki seranın ortasından 10 bitki ve seranın 4 kenarından tesadüfen seçilen 20 bitki (5 bitki X 4 kenar) olmak üzere toplam 30 bitkide feromon-su tuzağı ile ilaçlama yapılmalıdır.",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.15-20 | 6.1.1 Domates güvesi, [Tuta absoluta (Meyrick) (Lepidoptera:",
+     "sebze_zararlilari_zmtt.pdf s.10-11 | Domates Güvesi > 5.3 Biyoteknik Mücadele",
+     "sebze_zararlilari_zmtt.pdf s.10-11 | Domates Güvesi > 5.3 Biyoteknik Mücadele",
+     "acik_alan_domates_entegre.pdf s.15-20 | 6.1.1 Domates güvesi, [Tuta absoluta (Meyrick) (Lepidoptera:",
+     "sebze_zararlilari_zmtt.pdf s.10-11 | Domates Güvesi > 5.3 Biyoteknik Mücadele",
+     "ortualti_entegre.pdf s.12-18 | 6.1.1 Domates güvesi [Tuta absoluta (Meyrick) (Lepidoptera: "
+    ]
+   },
+   {
+    "diag": null,
+    "question": "Kırmızı örümcekle mücadelede hangi kültürel önlemler alınır?",
+    "numbers": 0,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 3.4,
+    "answer": "**Olası sorun:**\n\n- Zararlı ve hastalıkların bulaşması durumunda, kimyasal mücadeleye başvurulmalıdır.\n- Biyolojik mücadele yöntemlerinin etkinliği yetersizse, fiziksel mücadele (tümörler nedeniyle bitkiyi kesme) veya diğer zararlı mücadele yöntemleri kullanılmalıdır.\n- Üretici açık alan mı sera mi belirttiyse, serayı havalandır.\n- Kırmızı örümcekler (Tetranychus cinnabarinus) bitkinin yapraklarını zehirleyerek beslenirler.\n- Biyolojik mücadele yöntemleri uygunsuzsa, Phytoseidler, Coccinellidler ve predatör thripsler kullanılmalıdır.\n\n**Kontrol et:**\n\n- Zararlı ve hastalıkların sürekli olarak toplanarak sera veya tarlalardan uzaklaştırılmalıdır.\n- Toprak işlemesi yapılarak kırmızı örümceklerin kışladıkları bitki artıkları toprağa gömülmelidir.\n- Hastalıkların her yıl epidemi oluşturduğu yörelerde sırık domates yetiştiriciliği yapılmalıdır.\n- Biyolojik mücadele yöntemleri uygunsuzsa, kimyasal mücadeleye başvurulmalıdır.\n\n**Hemen yapılacaklar:**\n\n- Zararlı ve hastalıkların bulaşması durumunda, etken maddeyi (önceki kaynağı) kullanarak bitkinin zararlı ve hastalıklara karşı dayanıklılığını artırılmalıdır.\n\n**İlaçlama zamanı:**\n\n- Zararlı ve hastalıkların bulaşması halinde, etken maddeyi (önceki kaynağı) kullanarak bitkinin zararlı ve hastalıklara karşı dayanıklılığını artırılmalıdır.\n\n**İlaçlama zamanı:**",
+    "sources": [
+     "sebze_zararlilari_zmtt.pdf s.34-34 | Sebzelerde Kırmızıörümcekler > 5.1 Kültürel Önlemler",
+     "acik_alan_domates_entegre.pdf s.103-106 | 9. Mücadelenin Yönetimi",
+     "sebze_hastaliklari_zmtt.pdf s.10-10 | Domates Mildiyösü > 4.1 Kültürel Önlemler",
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),",
+     "sebze_zararlilari_zmtt.pdf s.14-14 | Domates Güvesi > 5.1 Kültürel Önlemler",
+     "ortualti_entegre.pdf s.30-33 | 6.1.5 Kırmızıörümcek [Tetranychus urticae Koch. (Acarina: Te"
+    ]
+   }
+  ]
+ },
+ "~/.cache/bitki-models/gemma-3-text-4b-it-4bit": {
+  "summary": {
+   "number_faithfulness": 1.0,
+   "citation_rate": 0.9823308270676693,
+   "invalid_citations": 0.0,
+   "template_echo": 0.0,
+   "seconds": 10.26,
+   "total_numbers": 41,
+   "total_unsupported": 0
+  },
+  "rows": [
+   {
+    "diag": "late_blight",
+    "question": "Hangi ilacı ne dozda kullanmalıyım, hasattan kaç gün önce kesmeliyim?",
+    "numbers": 8,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 1.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 11.4,
+    "answer": "**Olası sorunlar**\n\n*   Domates mildiyö hastalığı (Phytophthora infestans) [1, 3] - Hastalık yaprakta lekeler oluşturur ve bitkinin gövde, dallarına ve meyvelerine kadar yayılabilir. Hastalık, yüksek nem (80% üzeri) ve sıcaklık (19-22°C) koşullarında gelişir [1, 3].\n*   Hastalığın yayılması: Yaprak alt yüzeyindeki konidiosporlar rüzgar ve yağmur yoluyla diğer bitkilere yayılabilir [2].\n\n**Kontrol et**\n\n*   Yaprakta kahverengi ve siyah lekeler [1, 3]\n*   Yaprak alt yüzeyinde beyaz veya kül rengi konidi örtüsü [1, 3]\n*   Bitkinin gövde ve dallarında lekelenme [1, 3]\n*   Meyvelerde lekelenme ve renk değişimi [1, 3]\n\n**Hemen yapılacaklar**\n\n*   Serada havalandırmayı iyileştirin [1, 5]\n*   Sık dikimden kaçının [1, 5]\n*   Hastalıklı bitkileri seradan uzaklaştırın [1, 5]\n*   Açık alanda bitkileri hakim rüzgar yönüne dikin [1, 5]\n*   Hastalıklı bitki ve meyveleri tarladan uzaklaştırarak imha edin [1, 5]\n\n**İlaçlama zamanı**\n\n*   Hastalığın ilk belirtileri görüldüğünde ilaçlamaya başlayın [1, 4]\n*   Günlük ortalama sıcaklığın 16°C ve orantılı nemin en az %80 olması halinde ilaçlama yapın [6]\n*   Karadeniz Bölgesi’nde, ardışık 15 günlük yağış, orantılı nem ve ortalama sıcaklık toplamlarının belirlenmesiyle ilaçlama zamanını belirleyin [6]. İlaçlamadan sonraki 24 saat içinde ilacı yıkayacak bir yağış olması durumunda ilaçlama tekrarlanmalıdır [1, 4].\n*   Domates mildiyösünün kimyasal mücadelesinde kullanılacak bitki koruma ürünleri ve dozları Ek 1’de verilmiştir [1, 4].",
+    "sources": [
+     "ortualti_entegre.pdf s.43-45 | 6.2.2 Domates Mildiyösü [Phytophthora infestans (Mont. de Ba",
+     "acik_alan_domates_entegre.pdf s.22-24 | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B",
+     "ortualti_entegre.pdf s.43-45 | 6.2.2 Domates Mildiyösü [Phytophthora infestans (Mont. de Ba",
+     "acik_alan_domates_entegre.pdf s.22-24 | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B",
+     "acik_alan_domates_entegre.pdf s.22-24 | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B",
+     "acik_alan_domates_entegre.pdf s.22-24 | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B"
+    ]
+   },
+   {
+    "diag": "early_blight",
+    "question": "İlaçlamaya ne zaman başlamalıyım?",
+    "numbers": 1,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 1.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 9.7,
+    "answer": "**Olası sorun**\n\n*   Domates yapraklarında, özellikle alt yapraklardan başlayan, dairesel şekilli ve iç içe halkalar şeklinde lekeler oluşması [3], [4].\n*   Fide döneminde kök çürüklüğü veya kök boğazı yanıklığı gibi belirtilerle de hastalık kendini gösterebilir [3].\n*   Meyvelerde sapın tutunduğu kısımda koyu renkli çökükler ve sınırlanmış lekeler oluşabilir [3], [4].\n\n**Kontrol et**\n\n*   Yapraklar üzerinde, özellikle alt yapraklarda koyu renkli lekeler olup olmadığını kontrol et [3], [4].\n*   Lekelerin iç içe halkalar şeklinde olup olmadığını ve lekelerdeki renk değişimini gözlemle [3], [4].\n*   Fide ve bitkilerde sararma, yaprak dökümü gibi belirtileri kontrol et [3].\n*   Meyvelerde sapın tutunduğu kısımda koyu renkli çökükler ve lekeler olup olmadığını kontrol et [3], [4].\n\n**Hemen yapılacaklar**\n\n*   Hastalıklı bitki ve meyveleri hasat bitiminde ve bitkiasyon dönemi boyunca tarladan uzaklaştırarak imha et [2].\n*   Fidelikleri sık sık havalandır [2].\n*   Aşırı sulamaktan kaçın [2].\n*   Sertifikalı tohum veya sağlıklı fide kullan [2].\n*   Hastalık belirtileri ilk görüldüğünde, iklim koşulları hastalık gelişimini desteklediğinde ilaçlamaya başla [2], [5].\n\n**İlaçlama zamanı**\n\n*   Hastalık belirtileri ilk görüldüğünde, iklim koşulları hastalık gelişimini desteklediğinde ilaçlamaya başlanmalıdır [2], [5].\n*   İlaçlama, iklim koşulları hastalık gelişimini teşvik ettiğinde ve ilacın etki süresine bağlı olarak tekrarlanmalıdır [5].\n*   Ek 1’de verilmiştir.",
+    "sources": [
+     "ortualti_entegre.pdf s.73-74 | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+     "acik_alan_domates_entegre.pdf s.25-26 | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s",
+     "acik_alan_domates_entegre.pdf s.25-26 | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s",
+     "ortualti_entegre.pdf s.73-74 | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+     "sebze_hastaliklari_zmtt.pdf s.78-78 | Patlıcangillerde Erken Yaprak Yanıklığı > 4.2.1 İlaçlama zam",
+     "acik_alan_domates_entegre.pdf s.25-26 | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s"
+    ]
+   },
+   {
+    "diag": "leaf_mold",
+    "question": "Serada bu hastalığı nasıl önlerim?",
+    "numbers": 2,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 1.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 10.3,
+    "answer": "**Olası sorun**\n\n*   Domates yaprak küfü (Passalora fulva/Cladosporium fulvum) hastalığı, yaprakların alt yüzeyinde küf tabakası şeklinde kendini gösterir. Hastalık seralarda, özellikle yüksek oranda nem ve uygun sıcaklıkta (22-24°C) yayılır. Hastalık yaprakların üzerinde sarımsı lekeler oluşturur ve ilerleyen aşamada küf tabakasına dönüşür. Bu durum bitkinin büyümesini ve meyve verimini olumsuz etkiler [1, 2].\n*   Hastalık yaprakların üst yüzeyinde sarımsı lekeler şeklinde başlar ve ilerleyen aşamada yaprakların alt yüzeyinde küf tabakası oluşmasına neden olur [1, 2].\n\n**Kontrol et**\n\n*   Yaprakların alt yüzeyinde küf tabakası olup olmadığını kontrol et [1, 2].\n*   Yaprakların üzerinde sarımsı lekeler olup olmadığını incele [1, 2].\n*   Yaprakların genel durumunu ve bitki gelişimini gözlemle [1, 2].\n*   Seralardaki orantılı nem ve sıcaklık değerlerini kontrol et [2].\n\n**Hemen yapılacaklar**\n\n*   Seralarda iyi bir havalandırma sağlayarak orantılı nem ve sıcaklığın düşürülmesi sağlanmalıdır [3, 4].\n*   Hastalıkla ilgili bitki artıkları imha edilmelidir [3, 4].\n*   Hastalık yaprakların alt yüzeyinde küf tabakası şeklinde kendini gösterdiğinde ilaçlamaya başlanmalıdır [3].\n*   İlaçlama yaparken mutlaka yaprak alt yüzlerinde ve bitkinin her tarafında bir ilaç tabakası oluşturulmalıdır [3].\n\n**İlaçlama zamanı**\n\n*   Hastalık belirtileri görüldüğünde, özellikle yaprakların alt yüzeyinde küf tabakası oluşmaya başladığında ilaçlama yapılmalıdır [3].\n*   Domates yaprak küfü hastalığının kimyasal mücadelesinde kullanılacak bitki koruma ürünleri ve dozları Ek2'de verilmiştir [3].",
+    "sources": [
+     "ortualti_entegre.pdf s.72-73 | 7.2.4 Domates Yaprak Küfü [Fulvia fulva (Cooke) Cif. (=Clado",
+     "sebze_hastaliklari_zmtt.pdf s.12-13 | Domates Yaprak Küfü",
+     "ortualti_entegre.pdf s.72-73 | 7.2.4 Domates Yaprak Küfü [Fulvia fulva (Cooke) Cif. (=Clado",
+     "sebze_hastaliklari_zmtt.pdf s.13-13 | Domates Yaprak Küfü > 4.1 Kültürel Önlemler",
+     "sebze_hastaliklari_zmtt.pdf s.12-13 | Domates Yaprak Küfü",
+     "sebze_hastaliklari_zmtt.pdf s.13-13 | Domates Yaprak Küfü > 4.2.4 İlaçlama tekniği"
+    ]
+   },
+   {
+    "diag": "septoria_leaf_spot",
+    "question": "",
+    "numbers": 4,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.9285714285714286,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 8.2,
+    "answer": "**Olası sorun**\n\n*   Domates yapraklarında küçük, yuvarlak ve belirgin lekeler oluşması [1], [4]\n*   Lekelerin zamanla büyümesi ve koyu kahverengi/siyah piknitler oluşturması [1], [4]\n\n**Kontrol et**\n\n*   Yaprakların üzerinde, özellikle alt yapraklarda küçük, yuvarlak lekeleri incele [1], [4].\n*   Lekelerin içindeki siyah noktaları (piknitleri) kontrol et [1], [4].\n*   Lekelerin büyüklüğünü (3 mm’ye kadar) ölç [1], [4].\n*   Hastalığın şiddetini değerlendirmek için bitki fotoğrafları iste [1].\n\n**Hemen yapılacaklar**\n\n*   Hastalıktan ari sağlıklı tohum kullan [1], [2], [6].\n*   Ekim nöbeti uygulayın [1], [2], [6].\n*   Hastalıkla etkilenmiş bitkileri ve hasat artıkları toplayıp imha edin [1], [2], [6].\n*   Toprak hazırlığı yaparken, toprakta bulunan hastalıklı materyalleri temizleyin [2].\n\n**İlaçlama zamanı**\n\n*   Hastalığın ilk belirtileri görüldüğünde ilaçlamaya başlayın [1], [3].\n*   Kimyasal mücadelede kullanılacak bitki koruma ürünleri ve dozları Ek 3’de verilmiştir [3].\n*   İlaçlama, yağışlı ve rutubetli havalarda daha etkili olacaktır [1], [4].\n\nEk 1'de verilen ilaçlar şunlardır: (Bu kısım, Ek 3'teki bilgileri içerir. Burada yer almayacak.)",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.60-60 | 7.2.5 Domateste septorya yaprak lekesi hastalığı [Septoria l",
+     "acik_alan_domates_entegre.pdf s.60-60 | 7.2.5 Domateste septorya yaprak lekesi hastalığı [Septoria l",
+     "acik_alan_domates_entegre.pdf s.60-60 | 7.2.5 Domateste septorya yaprak lekesi hastalığı [Septoria l",
+     "sebze_hastaliklari_zmtt.pdf s.88-89 | Sebzelerde Septorya Yaprak Lekesi",
+     "sebze_hastaliklari_zmtt.pdf s.88-89 | Sebzelerde Septorya Yaprak Lekesi",
+     "sebze_hastaliklari_zmtt.pdf s.89-89 | Sebzelerde Septorya Yaprak Lekesi > 4.1 Kültürel Önlemler"
+    ]
+   },
+   {
+    "diag": "bacterial_spot",
+    "question": "Bakırlı ilaç işe yarar mı?",
+    "numbers": 5,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 1.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 10.5,
+    "answer": "**Olası sorun**\n\n*   Domateslerde bakteriyel leke hastalığı (Xanthomonas vesicatoria) [1, 2, 5]\n*   Hastalığın belirtileri yaprakta yağ damlası şeklinde başlayıp, kahverengimsi siyah renge dönüşen lekeler ve yaprakların kuruması [1, 2, 5]. Fidelerde enfeksiyon durumunda kavrulma ve ölüm [1, 2]. Meyve saplarında da benzer belirtiler görülebilir [1, 2].\n\n**Kontrol et**\n\n*   Yapraklarda sarı ve siyah lekeler [1, 2].\n*   Lekelerin yaprakta birleşerek sararmasına ve kurumasına neden olması [1, 2].\n*   Fide döneminde enfeksiyon durumunda bitkinin kavrulup ölmesi [1, 2].\n*   Hastalığın yayılmasını teşvik eden yağmur, rüzgar ve yüksek basınçlı ilaçlamalar [1, 3].\n\n**Hemen yapılacaklar**\n\n*   Sertifikalı tohum ve fideler kullan [1, 6].\n*   Hastalığın görüldüğü alanlarda domates ve biber dışındaki bitkilerle en az 2 yıl süreyle ekim nöbeti uygulamak [1, 6].\n*   Üretim sezonu sonunda tüm bitki artıkları sökülerek imha edilmesi [1, 6].\n*   Dengeli bir gübreleme programı uygulamak ve meyve bağlama döneminden önce aşırı gübrelemeden kaçınmak [1, 6].\n*   Bitkilerin ıslak olduğu zamanlarda serada çalışılmamasına özen göstermek [1, 6].\n*   Seralarda havalandırmaya dikkat etmek ve aşırı nem birikimini önlemek [1, 6].\n\n**İlaçlama zamanı**\n\n*   Yeşil aksam ilaçlamaları yapılır [2].\n*   İlaçlamalar bitki yüzeyi kuru olduğunda ve tüm bitkiler ilaçla kaplandığında yapılmalıdır [2].\n*   Hastalığın seyrine göre 8-10 gün aralıklarla, ilacın etki süresi göz önüne alınarak 2-3 kez ilaçlama yapılabilir [2].",
+    "sources": [
+     "ortualti_entegre.pdf s.82-84 | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+     "acik_alan_domates_entegre.pdf s.67-69 | 7.2.8 Domateste bakteriyel leke [Xanthomonas vesicatoria Doi",
+     "acik_alan_domates_entegre.pdf s.67-69 | 7.2.8 Domateste bakteriyel leke [Xanthomonas vesicatoria Doi",
+     "acik_alan_domates_entegre.pdf s.67-69 | 7.2.8 Domateste bakteriyel leke [Xanthomonas vesicatoria Doi",
+     "ortualti_entegre.pdf s.82-84 | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+     "ortualti_entegre.pdf s.82-84 | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic"
+    ]
+   },
+   {
+    "diag": "spider_mites",
+    "question": "İlaçlama eşiği nedir, doğal düşmanları var mı?",
+    "numbers": 2,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 1.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 10.8,
+    "answer": "**Olası sorunlar**\n\n*   Kırmızı örümcek zararı, bitki dokusunu zedeleyerek ürün verimini ve kalitesini düşürür [1, 2].\n*   Kırmızı örümcekler yaprakların alt yüzeyine ipek ağları örerek bitkiyi sararır ve kurumaa neden olur [1].\n*   Kırmızı örümcek yoğunluğu, bitki başına 5 adet nimf+ergin yoğunluğuna ulaştığında zararlı olarak kabul edilir [1, 2].\n\n**Kontrol et**\n\n*   Yaprakların alt yüzeyinde ipek ağları kontrol edin [1, 3].\n*   Yaprakların sararması ve kuruma belirtileri olup olmadığını gözlemleyin [1, 3].\n*   Kırmızı örümceklerin (gözle zor görülebilir erginler) varlığını kontrol edin [1, 3].\n*   Doğal düşman popülasyonunu (Phytoseiulus persimilis gibi) izleyin [4].\n\n**Hemen yapılacaklar**\n\n*   Zararlı ile bulaşık bitki artıklarını ortamdan uzaklaştırın [1, 3].\n*   Toprak işlemesi yapıp yabancı otlarla mücadele edin [1, 3].\n*   Kırmızı örümcek yoğunluğu yüksekse, Phytoseiulus persimilis gibi doğal düşmanları seraya getirin ve homojen olarak dağıtın [4].\n*   Kırmızı örümcek yoğunluğu tarla kenarında ve lokal olarak görülüyorsa, sadece bu alanları spesifik akarisitlerle ilaçlayın [1, 5].\n*   Kırmızı örümceklerin doğal düşman popülasyonunu koruyacak şekilde, kimyasal mücadeleden kaçının [1, 5].\n\n**İlaçlama zamanı**\n\n*   Kırmızı örümcek yoğunluğu bitki başına 5 adet nimf+ergin yoğunluğuna ulaştığında, biyolojik mücadele yetersiz kalırsa kimyasal ilaçlama yapılabilir [1, 2].\n*   Kimyasal ilaçlama yapılıyorsa, Ek2’deki dozlara göre spesifik akarisitler kullanılmalıdır [2].\n*   Doğal düşman popülasyonu yeterliyse, biyolojik mücadele yöntemleri tercih edilmelidir [4].",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),",
+     "ortualti_entegre.pdf s.30-33 | 6.1.5 Kırmızıörümcek [Tetranychus urticae Koch. (Acarina: Te",
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),",
+     "ortualti_entegre.pdf s.30-33 | 6.1.5 Kırmızıörümcek [Tetranychus urticae Koch. (Acarina: Te",
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),",
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),"
+    ]
+   },
+   {
+    "diag": "yellow_leaf_curl_virus",
+    "question": "Virüsün ilacı var mı, ne yapmalıyım?",
+    "numbers": 2,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 1.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 9.3,
+    "answer": "**Olası sorun**\n\n*   Domates sarı yaprak kıvırcıklık virüsü (TYLCV) enfeksiyonu, bitkilerde anormal büyüme ve şekil bozukluğu olan yapraklar ile meyve tutumunda azalmaya neden olur [1, 2].\n*   Hastalık, özellikle vektör böcek (beyazsinek) ile yayılır [1, 3].\n\n**Kontrol et**\n\n*   Yaprakların aşağı doğru kıvrılması ve deforme olması [1, 2].\n*   Yaprakların kayık şeklinde olması [1, 2].\n*   Gelişme durması veya yavaşlaması [1, 2].\n*   Çiçek dökümü artışı ve çiçeklenmede sorun [1, 2].\n*   Beyazsinek yoğunluğunun yüksek olması ve larva/pupa sayısının artması [3, 4].\n\n**Hemen yapılacaklar**\n\n*   Beyazsinek popülasyonunu izlemek ve sayımları yapmak [3, 4].\n*   Hastalık eşiği (yaprak başına 5 larva+pupa) dikkate alınmadan, virüsün görüldüğü yerlerde hemen mücadele başlatmak [4].\n*   Doğal düşmanları (M. melanotoma gibi) koruyucu önlemler almak [3].\n*   Hastalığa dayanıklı veya tolerant çeşitleri kullanmak ve vektör böceğin girişini engelleyici önlemler almak [2].\n\n**İlaçlama zamanı**\n\n*   Beyazsinek yoğunluğu ve larva/pupa sayısı belirli eşiği aştığında, virüsün görüldüğü yerlerde ilaçlama başlanmalıdır [4].\n*   İlaçlama, vektör böceğin aktif olduğu dönemde yapılmalıdır [3].\n*   İlaçların etki süreleri ve hasat öncesi bekleme süreleri Ek 2'de verilmiştir [5].",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.79-79 | 7.2.16 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow",
+     "ortualti_entegre.pdf s.86-86 | 7.2.12 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow",
+     "ortualti_entegre.pdf s.18-22 | 6.1.2 Tütün beyazsineği [Bemisia tabaci (Genn.)] ve Sera bey",
+     "acik_alan_domates_entegre.pdf s.30-33 | 7.1.3 Tütün beyazsineği [Bemisia tabaci (Genn.)] ve Sera bey",
+     "ortualti_entegre.pdf s.18-22 | 6.1.2 Tütün beyazsineği [Bemisia tabaci (Genn.)] ve Sera bey",
+     "ortualti_entegre.pdf s.86-86 | 7.2.12 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow"
+    ]
+   },
+   {
+    "diag": "mosaic_virus",
+    "question": "Nasıl bulaşır, hasta bitkileri ne yapayım?",
+    "numbers": 2,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 0.8947368421052632,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 12.6,
+    "answer": "**Olası sorun**\n\n*   Domates mozaik virüsü (ToMV) enfeksiyonu, yaprakta açık yeşil ve sarı lekelerle başlayıp mozaik desenlere dönüşür. [1, 4]\n*   Hastalık belirtileri arasında yaprakta kabarcık oluşumu, sertlik ve şekilsizleşme görülür. [4]\n*   Meyve sayısında azalma, meyvelerde şekil bozuklukları ve iç kahverengileşme görülebilir. [5]\n*   Enfeksiyonun erken dönemlerinde genç bitkiler ölebilir veya bodurlaşma ve meyve deformasyonu meydana gelebilir. [1, 2]\n\n**Kontrol et**\n\n*   Yaprakların üzerinde açık yeşil ve sarı lekeleri dikkatlice incele. [1, 4]\n*   Lekelerin mozaik desenlere dönüştüğünü kontrol et. [1, 4]\n*   Yaprakların sert ve şekilsiz olup olmadığını gözlemle. [4]\n*   Meyvelerdeki şekil bozukluklarını ve kahverengi bölgeleri incele. [5]\n\n**Hemen yapılacaklar**\n\n*   Enfekte olmuş bitkileri ve yaprak/tane örneklerini laboratuvara göndererek teşhisin kesinleşmesini sağla. [1]\n*   Toprakta ve bitki artıklarında ToMV’nin varlığını araştır. [1, 4]\n*   Hastalıkla bulaşabilecek böcekleri (özellikle ısırıcı-çiğneyici ağız yapısına sahip olanları) kontrol et ve mücadele et. [1, 4]\n*   Toprağı temizle ve sağlıklı bitki materyali kullan. [1]\n*   Hava sirkülasyonunu artırmak için serayı havalandır. [1]\n*   Toprak hazırlığı sırasında dikkatli ol, bitki kalıntılarını temizle. [1]\n\n**İlaçlama zamanı**\n\n*   ToMV’nin yayılımını engellemek için bitkilerin erken yaşta, özellikle de şube ve meyve oluşumu başladığında ilaçlama yapmaya başla. [1]\n*   İlaçlamayı bitkiyi etkileyen virüsün yayılımı başladığında, yani ilk belirtiler görüldüğünde başlat. [1]\n*   İlaçlama zamanı, bitki yaşına ve enfeksiyonun şiddetine göre ayarlanmalıdır. [1]\n\n**Ek 1: İlaçlama için önerilen ilaçlar (Örnek)**\n*   **Ek 1'de verilmiştir.** (Bu kısımda, kullanılacak ilaçların adını, dozunu ve hasat öncesi/sonrası bekleme sürelerini eklemeniz gerekir.)",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.76-78 | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+     "acik_alan_domates_entegre.pdf s.76-78 | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+     "acik_alan_domates_entegre.pdf s.76-78 | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+     "ortualti_entegre.pdf s.86-87 | 7.2.13 Domates mozaik virüsü (Tomato mosaic virus-ToMV)",
+     "ortualti_entegre.pdf s.86-87 | 7.2.13 Domates mozaik virüsü (Tomato mosaic virus-ToMV)",
+     "acik_alan_domates_entegre.pdf s.76-78 | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM"
+    ]
+   },
+   {
+    "diag": null,
+    "question": "Domates güvesi için dekara kaç feromon tuzağı asmalıyım?",
+    "numbers": 12,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 1.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 10.2,
+    "answer": "**Olası sorun**\n\n*   Domates güvesi (Tuta absoluta) populasyonunda artış [1, 2].\n*   Bitkide larva ve pupa bulunması veya meyve bulaşıklığının %5’i aşması [1, 2].\n\n**Kontrol et**\n\n*   Bitkinin çiçek, yaprak, sap, meyve ve sürgünlerinde yumurta, larva ve pupa aranmalı [1, 4].\n*   Her iki seranın ortasından 10 bitki ve seranın 4 kenarından tesadüfen seçilen 20 bitkide zararlı sayısı (25 adet veya daha fazla) ve/veya meyvede %5 bulaşıklık kontrol edilmeli [2].\n*   Serada/tarlada ilk ergin görüldüğünde feromon tuzakları yerleştirilmeli [1, 2].\n*   Tuzaklardaki su seviyesi düzenli olarak kontrol edilmeli ve azaldığında yenilenmeli [1, 3].\n\n**Hemen yapılacaklar**\n\n*   Serada/tarlada eşeysel çekici delta tipi feromon tuzakları (1 adet/da veya seranın büyüklüğüne göre 100 m2’ye 1 adet) yerleştirilmeli [1, 2].\n*   Seranın kenarlarında havalandırmadan kaynaklı feromon kaybını önlemek için 2 adet feromon yayıcı asılmalı [2].\n*   Domates güvesi sayımları yapılıp, 100 bitkiden 5’inde zararlının herhangi bir biyolojik dönemi bulunduğunda kimyasal mücadele uygulanmalı [1, 4].\n*   Biyoteknik yöntem uygulanan seralarda havalandırma açıklıklarının tül ile kapalı ve seranın çift kapılı olması sağlanmalı [6].\n\n**İlaçlama zamanı**\n\n*   Domates güvesi sayımları, bitkide zararlının herhangi bir biyolojik dönemi bulunduğunda kimyasal mücadele yapılmalı [1, 4].\n*   Feromon yayıcıların etki süresi dolduğunda yenilenmeli [5].",
+    "sources": [
+     "acik_alan_domates_entegre.pdf s.15-20 | 6.1.1 Domates güvesi, [Tuta absoluta (Meyrick) (Lepidoptera:",
+     "sebze_zararlilari_zmtt.pdf s.10-11 | Domates Güvesi > 5.3 Biyoteknik Mücadele",
+     "sebze_zararlilari_zmtt.pdf s.10-11 | Domates Güvesi > 5.3 Biyoteknik Mücadele",
+     "acik_alan_domates_entegre.pdf s.15-20 | 6.1.1 Domates güvesi, [Tuta absoluta (Meyrick) (Lepidoptera:",
+     "sebze_zararlilari_zmtt.pdf s.10-11 | Domates Güvesi > 5.3 Biyoteknik Mücadele",
+     "ortualti_entegre.pdf s.12-18 | 6.1.1 Domates güvesi [Tuta absoluta (Meyrick) (Lepidoptera: "
+    ]
+   },
+   {
+    "diag": null,
+    "question": "Kırmızı örümcekle mücadelede hangi kültürel önlemler alınır?",
+    "numbers": 3,
+    "unsupported_numbers": [],
+    "number_faithfulness": 1.0,
+    "citation_rate": 1.0,
+    "invalid_citations": 0,
+    "template_echo": false,
+    "seconds": 9.6,
+    "answer": "**Olası sorun**\n\n*   Kırmızı örümcek zararı, bitki dokusunu zedeleyerek ürün verimini ve kalitesini düşürür [1], [4].\n*   Yılda 10-12 döl verebilirler ve hızla çoğalabilirler [4].\n\n**Kontrol et**\n\n*   Yaprakların sararması ve kıvrılma [4].\n*   Bitki sürgünlerinin ve dallarının ağ ile kaplanması [4].\n*   Yaprakların kuruması [4].\n*   Bitki artıklarında kırmızı örümceklerin bulunması [1], [4].\n\n**Hemen yapılacaklar**\n\n*   Kırmızı örümcek ile bulaşık bitki artıkları tarladan uzaklaştırılmalı ve imha edilmelidir [1], [4].\n*   Toprak işlemesi yapılarak kırmızı örümceklerin kışladıkları bitki artıkları toprağa gömülmelidir [1], [4].\n*   Tarla içindeki yabancı otlarla mücadele edilmelidir [1], [4].\n*   Sağlıklı üretim materyali kullanılmalıdır [5].\n*   Konukçu bitkinin çevresine yonca bitkisinin ekilmesi önlenmelidir [5].\n*   Hastalık ve zararlılarla bulaşık bitkiler tarladan uzaklaştırılmalı imha edilmelidir [5].\n\n**İlaçlama zamanı**\n\n*   Kültürel önlemlerin alınması yeterli olmazsa, insan ve çevreye en az olumsuz etkisi olan mücadele yöntemlerine öncelik verilmeli, bu yöntemler arasında fiziksel, biyoteknolojik ve biyolojik mücadele yer almalıdır [2].\n*   Kimyasal mücadeleye başvurulacaksa, zararlıya karşı etkili olan ilaçlar kullanılmalı ve doğal düşmanlara (Phytoseiulus persimilis gibi) zarar vermeyen ilaçlar tercih edilmelidir [6].\n*   Kırmızı örümcekler için yaprak başına 5 adet kırmızıörümcek bulunduğunda, biyolojik mücadelede Phytoseiulus persimilis kullanılabilir [6].",
+    "sources": [
+     "sebze_zararlilari_zmtt.pdf s.34-34 | Sebzelerde Kırmızıörümcekler > 5.1 Kültürel Önlemler",
+     "acik_alan_domates_entegre.pdf s.103-106 | 9. Mücadelenin Yönetimi",
+     "sebze_hastaliklari_zmtt.pdf s.10-10 | Domates Mildiyösü > 4.1 Kültürel Önlemler",
+     "acik_alan_domates_entegre.pdf s.28-29 | 7.1.1 Kırmızı örümcekler [Tetranychus cinnabarinus (Boisd.),",
+     "sebze_zararlilari_zmtt.pdf s.14-14 | Domates Güvesi > 5.1 Kültürel Önlemler",
+     "ortualti_entegre.pdf s.30-33 | 6.1.5 Kırmızıörümcek [Tetranychus urticae Koch. (Acarina: Te"
+    ]
+   }
+  ]
+ }
+}

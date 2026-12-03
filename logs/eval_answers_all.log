@@ -1,0 +1,54 @@
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-small'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 43812.21it/s]
+[gemma-3-1b-it-4bit] late_blight            sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (2.8 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] early_blight           sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (0.8 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] leaf_mold              sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (0.8 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] septoria_leaf_spot     sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (0.8 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] bacterial_spot         sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (2.4 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] spider_mites           sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (0.8 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] yellow_leaf_curl_virus sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (0.9 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] mosaic_virus           sayı sadakati=1.00 atıf=0.08 geçersiz=0 kopya=0 (2.9 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] -                      sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (0.6 sn) desteksiz=[]
+[gemma-3-1b-it-4bit] -                      sayı sadakati=1.00 atıf=0.00 geçersiz=0 kopya=0 (0.7 sn) desteksiz=[]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-small'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 30698.68it/s]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] late_blight            sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.2 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] early_blight           sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.0 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] leaf_mold              sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.1 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] septoria_leaf_spot     sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (2.5 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] bacterial_spot         sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.4 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] spider_mites           sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.2 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] yellow_leaf_curl_virus sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.1 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] mosaic_virus           sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.8 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] -                      sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.9 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b_it200)] -                      sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.2 sn) desteksiz=[]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-small'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 32232.73it/s]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] late_blight            sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.5 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] early_blight           sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.1 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] leaf_mold              sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (2.8 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] septoria_leaf_spot     sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (2.9 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] bacterial_spot         sayı sadakati=1.00 atıf=0.65 geçersiz=0 kopya=0 (3.6 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] spider_mites           sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.5 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] yellow_leaf_curl_virus sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (4.0 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] mosaic_virus           sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (3.0 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] -                      sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (4.7 sn) desteksiz=[]
+[gemma-3-1b-it-4bit + LoRA(lora_gemma1b)] -                      sayı sadakati=1.00 atıf=0.94 geçersiz=0 kopya=0 (3.9 sn) desteksiz=[]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-small'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13623.43it/s]
+[gemma-3-text-4b-it-4bit] late_blight            sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (11.7 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] early_blight           sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (10.1 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] leaf_mold              sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (8.6 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] septoria_leaf_spot     sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (8.9 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] bacterial_spot         sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (10.2 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] spider_mites           sayı sadakati=1.00 atıf=0.80 geçersiz=0 kopya=0 (10.1 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] yellow_leaf_curl_virus sayı sadakati=1.00 atıf=0.67 geçersiz=0 kopya=0 (9.5 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] mosaic_virus           sayı sadakati=1.00 atıf=0.40 geçersiz=0 kopya=0 (9.9 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] -                      sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (10.9 sn) desteksiz=[]
+[gemma-3-text-4b-it-4bit] -                      sayı sadakati=1.00 atıf=1.00 geçersiz=0 kopya=0 (10.2 sn) desteksiz=[]
+
+model                                    sayı sadakati atıf oranı geçersiz atıf talimat kopyası  desteksiz/toplam sayı  atıf desteği (rastgele)  ort. sn
+gemma-3-1b-it-4bit                                1.00       0.01          0.00            0.00          0/78                  0.50 (0.50)           1.4
+gemma-3-1b-it-4bit + LoRA(lora_gemma1b_i          1.00       1.00          0.00            0.00          0/8                   0.55 (0.44)           3.2
+gemma-3-1b-it-4bit + LoRA(lora_gemma1b)           1.00       0.96          0.00            0.00          0/30                  0.60 (0.41)           3.5
+gemma-3-text-4b-it-4bit                           1.00       0.89          0.00            0.00          0/25                  0.63 (0.45)          10.0

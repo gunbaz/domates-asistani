@@ -1,0 +1,80 @@
+{"q": "Yapraklarda kenardan başlayan büyük, düzensiz, su emmiş gibi koyu yeşil-kahverengi lekeler var; sabahları alt yüzde beyaz pamuk gibi bir tabaka görüyorum", "target": "late_blight", "type": "belirti"}
+{"q": "Meyvelerde sert, yağlı görünümlü kahverengi lekeler çıktı, birkaç günde bütün tarla yanmış gibi oldu", "target": "late_blight", "type": "belirti"}
+{"q": "Serin ve nemli havadan sonra gövdede kahverengi uzun lekeler oluştu, yapraklar kurudu", "target": "late_blight", "type": "belirti"}
+{"q": "Geç yanıklık hastalığı için hangi koşullarda ilaçlamaya başlanır?", "target": "late_blight", "type": "ad"}
+{"q": "Phytophthora infestans nasıl kışı geçirir?", "target": "late_blight", "type": "ad"}
+{"q": "En alttaki yaşlı yapraklarda koyu kahverengi, iç içe halkalar şeklinde lekeler var, çevresi sararıyor", "target": "early_blight", "type": "belirti"}
+{"q": "Fidelerde kökboğazında kahverengi çökük leke oluştu ve fideler devriliyor, yapraklarda da halkalı lekeler var", "target": "early_blight", "type": "belirti"}
+{"q": "Meyvenin sap tarafında siyah kadifemsi küf ile çökük leke var, yapraklarda da halkalı lekeler gördüm", "target": "early_blight", "type": "belirti"}
+{"q": "Alternaria solani hangi sıcaklıkta gelişir?", "target": "early_blight", "type": "ad"}
+{"q": "Erken yaprak yanıklığına karşı kültürel önlemler nelerdir?", "target": "early_blight", "type": "ad"}
+{"q": "Serada yaprakların üstünde soluk sarı lekeler, altında ise zeytin yeşili-kahverengi kadife gibi bir örtü oluştu", "target": "leaf_mold", "type": "belirti"}
+{"q": "Seradaki nem çok yüksek, yaprakların alt yüzünde kahverengi küf tabakası var ve yapraklar kıvrılıp kuruyor", "target": "leaf_mold", "type": "belirti"}
+{"q": "Fulvia fulva ile mücadelede havalandırma neden önemli?", "target": "leaf_mold", "type": "ad"}
+{"q": "Yapraklarda toplu iğne başı büyüklüğünde, çok sayıda, ortası açık renkli kenarı koyu lekeler var; alt yapraklardan başlayıp yukarı çıkıyor", "target": "septoria_leaf_spot", "type": "belirti"}
+{"q": "Lekelerin ortasında büyüteçle bakınca küçük siyah noktalar görünüyor, yapraklar dökülüyor", "target": "septoria_leaf_spot", "type": "belirti"}
+{"q": "Septoria lycopersici bitki artıklarında nasıl yaşar?", "target": "septoria_leaf_spot", "type": "ad"}
+{"q": "Yapraklarda küçük, su emmiş gibi, sonra siyahlaşan köşeli lekeler var; meyvede kabuklu siğil gibi kabarıklıklar oluştu", "target": "bacterial_spot", "type": "belirti"}
+{"q": "Yağmurlu havada yaprak lekeleri birleşip yaprak yanıklığı yaptı, meyvelerde kabarcık şeklinde siyah lekeler var, tohumla geçtiğini duydum", "target": "bacterial_spot", "type": "belirti"}
+{"q": "Xanthomonas vesicatoria ile bulaşık tohum nasıl temizlenir?", "target": "bacterial_spot", "type": "ad"}
+{"q": "Domateste bakteriyel lekeye karşı ekim nöbeti kaç yıl olmalı?", "target": "bacterial_spot", "type": "ad"}
+{"q": "Yaprakların üstünde iğne ucu gibi beyaz-sarı benekler oluştu, alt yüzünde tozlu gibi ince ağ var", "target": "spider_mites", "type": "belirti"}
+{"q": "Sıcak ve kuru havada yapraklar bronz renge döndü, büyüteçle bakınca alt yüzde çok küçük hareketli canlılar ve yumurtalar görüyorum", "target": "spider_mites", "type": "belirti"}
+{"q": "Tetranychus urticae için sayım nasıl yapılır?", "target": "spider_mites", "type": "ad"}
+{"q": "Akarlara karşı avcı akar salımı yapılabilir mi?", "target": "spider_mites", "type": "ad"}
+{"q": "Genç yapraklar küçük kaldı, kenarlarından yukarı doğru kıvrılıp sarardı; bitki çalı gibi bodur kaldı ve çiçekleri döküldü", "target": "yellow_leaf_curl_virus", "type": "belirti"}
+{"q": "Bitkilerin üzerinde çok sayıda beyaz küçük sinek uçuşuyor ve yapraklar kaşık gibi kıvrılıyor", "target": "yellow_leaf_curl_virus", "type": "belirti"}
+{"q": "Bemisia tabaci hangi virüsü taşır?", "target": "yellow_leaf_curl_virus", "type": "ad"}
+{"q": "TYLCV'ye dayanıklı çeşit kullanmak işe yarar mı?", "target": "yellow_leaf_curl_virus", "type": "ad"}
+{"q": "Yapraklarda açık yeşil ve koyu yeşil alanlar karışık desen oluşturuyor, yapraklar eğreltiotu gibi incelip şekilsizleşti", "target": "mosaic_virus", "type": "belirti"}
+{"q": "Meyvelerde iç kısımda kahverengileşme ve düzensiz olgunlaşma var, yapraklar alacalı", "target": "mosaic_virus", "type": "belirti"}
+{"q": "Domates mozaik virüsü sigara ile bulaşır mı?", "target": "mosaic_virus", "type": "ad"}
+{"q": "ToMV ile bulaşık aletler nasıl dezenfekte edilir?", "target": "mosaic_virus", "type": "ad"}
+{"q": "Yaprakların içinde beyaz, şeffaf galeriler var, meyvelerde de küçük delikler ve içinde tırtıl pisliği görüyorum", "target": "tuta_absoluta", "type": "belirti"}
+{"q": "Meyvenin sap altından açılmış delikler ve yaprakta yassı galeriler oluşmuş, küçük gri kelebekler uçuşuyor", "target": "tuta_absoluta", "type": "belirti"}
+{"q": "Tuta absoluta için kitle yakalama nasıl yapılır?", "target": "tuta_absoluta", "type": "ad"}
+{"q": "Domates güvesinin doğal düşmanları nelerdir?", "target": "tuta_absoluta", "type": "ad"}
+{"q": "Büyük yeşil tırtıllar meyvelerin içine girip oyuyor, meyveler çürüyor", "target": "helicoverpa", "type": "belirti"}
+{"q": "Helicoverpa armigera ile mücadelede ilaçlama zamanı nasıl belirlenir?", "target": "helicoverpa", "type": "ad"}
+{"q": "Yeşilkurdun yumurtaları nereye bırakılır?", "target": "helicoverpa", "type": "ad"}
+{"q": "Gece yapraklar ve olgun meyveler yeniyor, meyvelerde büyük oyuklar var; tırtıl rengi yeşil ile kahverengi arası", "target": "helicoverpa", "type": "belirti"}
+{"q": "Sabah çiğ kalkmadan yapraklarda gri-yeşil ıslak lekeler beliriyor, öğlen kahverengileşip kuruyor", "target": "late_blight", "type": "belirti"}
+{"q": "Yeşil meyvelerde kahverengi, sert ve parlak lekeler var, lekelerin kenarı belirsiz", "target": "late_blight", "type": "belirti"}
+{"q": "Bitkinin tepesinden aşağıya doğru yapraklar ve saplar siyahlaşıp çöktü, koku yok", "target": "late_blight", "type": "belirti"}
+{"q": "Domates mildiyösünde tahmin ve uyarı nasıl yapılır?", "target": "late_blight", "type": "ad"}
+{"q": "Mildiyöye karşı sırık domates yetiştiriciliği neden öneriliyor?", "target": "late_blight", "type": "ad"}
+{"q": "Yaprak üzerinde yuvarlak kahverengi lekeler var, lekenin içinde halka halka çizgiler görünüyor, etrafı sarı", "target": "early_blight", "type": "belirti"}
+{"q": "Lekeler önce yaşlı yapraklarda çıktı, sonra gövdede de koyu çökük alanlar oluştu", "target": "early_blight", "type": "belirti"}
+{"q": "Erken yanıklık tohumla taşınır mı?", "target": "early_blight", "type": "ad"}
+{"q": "Alternaria hastalığı fide döneminde nasıl zarar verir?", "target": "early_blight", "type": "ad"}
+{"q": "Serada yaprak altında kahverengi-mor kadifemsi lekeler, yaprak üstünde sarı alanlar; havalandırma yetersiz", "target": "leaf_mold", "type": "belirti"}
+{"q": "Seradaki yaşlı yapraklar sararıp kıvrılıyor, altında küf tabakası var, nem sürekli %90'ın üstünde", "target": "leaf_mold", "type": "belirti"}
+{"q": "Yaprak küfü etmeni sera içinde nasıl yayılır?", "target": "leaf_mold", "type": "ad"}
+{"q": "Alt yapraklarda çok sayıda küçük gri merkezli lekeler, lekelerin kenarı koyu kahverengi, yapraklar sararıp dökülüyor", "target": "septoria_leaf_spot", "type": "belirti"}
+{"q": "Yağmurlu dönemde yaprak lekeleri hızla çoğaldı, lekelerin içinde siyah benekler var ama meyvelerde leke yok", "target": "septoria_leaf_spot", "type": "belirti"}
+{"q": "Septorya yaprak lekesi hangi sıcaklıklarda gelişir?", "target": "septoria_leaf_spot", "type": "ad"}
+{"q": "Yaprak kenarlarında yanıklık ve küçük siyah lekeler, meyvede kabarık kahverengi kabuklu lekeler oluştu", "target": "bacterial_spot", "type": "belirti"}
+{"q": "Fidelerde yapraklarda küçük siyah lekeler ve sarı hale var, fideler aynı tohum partisinden", "target": "bacterial_spot", "type": "belirti"}
+{"q": "Bakteriyel lekeyle bulaşık tarlada sulamadan sonra neden çalışılmamalı?", "target": "bacterial_spot", "type": "ad"}
+{"q": "Xanthomonas hangi bitkilerde de hastalık yapar?", "target": "bacterial_spot", "type": "ad"}
+{"q": "Yapraklarda sarımsı noktacıklar birleşip yaprak beyazlaştı, sürgün uçlarında ince örümcek ağı var", "target": "spider_mites", "type": "belirti"}
+{"q": "Tarla kenarındaki toz yolu yanındaki bitkilerde yapraklar kuruyor ve alt yüzde minik kırmızı noktalar hareket ediyor", "target": "spider_mites", "type": "belirti"}
+{"q": "Kırmızı örümceğin konukçu yabancı otları nelerdir?", "target": "spider_mites", "type": "ad"}
+{"q": "Kırmızı örümcek sıcakta neden hızla çoğalır?", "target": "spider_mites", "type": "ad"}
+{"q": "Fide dikiminden kısa süre sonra yapraklar küçüldü, kenarları sarardı ve yukarı kıvrıldı, meyve tutmadı", "target": "yellow_leaf_curl_virus", "type": "belirti"}
+{"q": "Sarı yapışkan tuzaklarda çok sayıda küçük beyaz sinek yakalanıyor ve bazı bitkiler bodur kaldı", "target": "yellow_leaf_curl_virus", "type": "belirti"}
+{"q": "Beyazsinek için sarı yapışkan tuzak kaç adet asılmalı?", "target": "yellow_leaf_curl_virus", "type": "ad"}
+{"q": "Sarı yaprak kıvırcıklık virüsünde erken enfeksiyon neden daha zararlı?", "target": "yellow_leaf_curl_virus", "type": "ad"}
+{"q": "Yapraklarda açık-koyu yeşil alacalanma ve kabarcıklanma var, bitkiler biraz bodur", "target": "mosaic_virus", "type": "belirti"}
+{"q": "Budama yaptığım sıralarda yaprakları alacalı ve şekilsiz bitkiler çoğaldı", "target": "mosaic_virus", "type": "belirti"}
+{"q": "Mozaik virüsü toprakta ne kadar canlı kalır?", "target": "mosaic_virus", "type": "ad"}
+{"q": "Tohumda mozaik virüsü bulaşıklığı nasıl giderilir?", "target": "mosaic_virus", "type": "ad"}
+{"q": "Yapraklarda şeffaf lekeler ve içinde siyah dışkılar olan galeriler var, sürgün uçları kuruyor", "target": "tuta_absoluta", "type": "belirti"}
+{"q": "Olgun meyvelerde küçük delikler ve içinde çürüme başladı, yapraklarda da tünel izleri var", "target": "tuta_absoluta", "type": "belirti"}
+{"q": "Domates güvesi bir yılda kaç döl verir?", "target": "tuta_absoluta", "type": "ad"}
+{"q": "Domates güvesine karşı sera girişinde hangi önlemler alınır?", "target": "tuta_absoluta", "type": "ad"}
+{"q": "Yeşil meyvelerde büyük delikler var, delikten içeri giren kalın bir tırtıl var", "target": "helicoverpa", "type": "belirti"}
+{"q": "Çiçek ve genç meyvelerde yenik izleri ve büyük tırtıllar görüyorum, tırtıl sırtında açık renkli çizgiler var", "target": "helicoverpa", "type": "belirti"}
+{"q": "Yeşilkurt için feromon tuzakları ne zaman asılır?", "target": "helicoverpa", "type": "ad"}
+{"q": "Helicoverpa armigera'nın doğal düşmanları nelerdir?", "target": "helicoverpa", "type": "ad"}
+{"q": "Meyvelerin içi oyulmuş, delik ağzında tırtıl dışkısı var ve meyveler yere düşüyor", "target": "helicoverpa", "type": "belirti"}

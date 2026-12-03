@@ -1,0 +1,19 @@
+# macOS / exFAT
+._*
+.DS_Store
+# Büyük veya yeniden üretilebilir dosyalar (scripts/download_data.sh ile indirilir)
+data/*.zip
+data/docs/*.pdf
+data/index/
+models/*.pt
+__pycache__/
+*.pyc
+data/ood/
+.claude/
+# Yeniden üretilebilir büyük çıktılar
+models/*_ood_bank.npy
+models/*_ood_neg.npy
+models/lora_gemma1b/0000*_adapters.safetensors
+models/lora_gemma1b_it200/
+data/sft/raw.jsonl
+logs/download_*.log

@@ -1,0 +1,27 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+cihaz=mps model=efficientnet_b0 train=12710 val=2725 test=2725
+epoch 1/5  train_loss=1.219 train_acc=0.7907  val_loss=0.654 val_acc=0.9736  (148 sn)
+epoch 2/5  train_loss=0.603 train_acc=0.9762  val_loss=0.551 val_acc=0.9908  (105 sn)
+epoch 3/5  train_loss=0.552 train_acc=0.9903  val_loss=0.532 val_acc=0.9960  (107 sn)
+epoch 4/5  train_loss=0.530 train_acc=0.9961  val_loss=0.526 val_acc=0.9952  (106 sn)
+epoch 5/5  train_loss=0.526 train_acc=0.9965  val_loss=0.522 val_acc=0.9974  (106 sn)
+Matplotlib is building the font cache; this may take a moment.
+
+TEST  acc=0.9960  macro_f1=0.9955
+                        precision    recall  f1-score   support
+
+        bacterial_spot     1.0000    0.9906    0.9953       319
+          early_blight     0.9867    0.9867    0.9867       150
+           late_blight     0.9895    0.9895    0.9895       286
+             leaf_mold     1.0000    1.0000    1.0000       143
+    septoria_leaf_spot     1.0000    0.9962    0.9981       266
+          spider_mites     0.9921    1.0000    0.9960       251
+           target_spot     0.9859    0.9953    0.9906       211
+yellow_leaf_curl_virus     0.9988    0.9988    0.9988       804
+          mosaic_virus     1.0000    1.0000    1.0000        56
+               healthy     1.0000    1.0000    1.0000       239
+
+              accuracy                         0.9960      2725
+             macro avg     0.9953    0.9957    0.9955      2725
+          weighted avg     0.9960    0.9960    0.9960      2725
+

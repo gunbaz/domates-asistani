@@ -1,0 +1,670 @@
+{
+ "hybrid +ürün": {
+  "summary": {
+   "hit@1": 0.55,
+   "hit@3": 0.6,
+   "hit@5": 0.65,
+   "mrr@10": 0.6,
+   "hit@3_by_type": {
+    "belirti": 0.36363636363636365,
+    "ad": 0.8888888888888888
+   }
+  },
+  "rows": [
+   {
+    "q": "Yapraklarda kenardan başlayan büyük, düzensiz, su emmiş gibi koyu yeşil-kahverengi lekeler var; sabahları alt yüzde beyaz pamuk gibi bir tabaka görüyorum",
+    "target": "late_blight",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": ""
+   },
+   {
+    "q": "Meyvelerde sert, yağlı görünümlü kahverengi lekeler çıktı, birkaç günde bütün tarla yanmış gibi oldu",
+    "target": "late_blight",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "acik_alan_domates_entegre.pdf | Ek 1",
+    "expansion": ""
+   },
+   {
+    "q": "Serin ve nemli havadan sonra gövdede kahverengi uzun lekeler oluştu, yapraklar kurudu",
+    "target": "late_blight",
+    "type": "belirti",
+    "first_hit": 6,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": ""
+   },
+   {
+    "q": "Geç yanıklık hastalığı için hangi koşullarda ilaçlamaya başlanır?",
+    "target": "late_blight",
+    "type": "ad",
+    "first_hit": 6,
+    "top1": "sebze_hastaliklari_zmtt.pdf | Yaprağı Yenen Sebzelerde Külleme > 4.2.1 İlaçlama zamanı",
+    "expansion": ""
+   },
+   {
+    "q": "Phytophthora infestans nasıl kışı geçirir?",
+    "target": "late_blight",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.2.1 Domates mildiyösü [Phytophthora infestans (Mont.) de B",
+    "expansion": ""
+   },
+   {
+    "q": "En alttaki yaşlı yapraklarda koyu kahverengi, iç içe halkalar şeklinde lekeler var, çevresi sararıyor",
+    "target": "early_blight",
+    "type": "belirti",
+    "first_hit": 2,
+    "top1": "acik_alan_domates_entegre.pdf | Ek 1",
+    "expansion": ""
+   },
+   {
+    "q": "Fidelerde kökboğazında kahverengi çökük leke oluştu ve fideler devriliyor, yapraklarda da halkalı lekeler var",
+    "target": "early_blight",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | Ek 1",
+    "expansion": ""
+   },
+   {
+    "q": "Meyvenin sap tarafında siyah kadifemsi küf ile çökük leke var, yapraklarda da halkalı lekeler gördüm",
+    "target": "early_blight",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": ""
+   },
+   {
+    "q": "Alternaria solani hangi sıcaklıkta gelişir?",
+    "target": "early_blight",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s",
+    "expansion": ""
+   },
+   {
+    "q": "Erken yaprak yanıklığına karşı kültürel önlemler nelerdir?",
+    "target": "early_blight",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "sebze_hastaliklari_zmtt.pdf | Patlıcangillerde Erken Yaprak Yanıklığı > 4.1 Kültürel Önlem",
+    "expansion": ""
+   },
+   {
+    "q": "Serada yaprakların üstünde soluk sarı lekeler, altında ise zeytin yeşili-kahverengi kadife gibi bir örtü oluştu",
+    "target": "leaf_mold",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "acik_alan_domates_entegre.pdf | Ek 1",
+    "expansion": ""
+   },
+   {
+    "q": "Seradaki nem çok yüksek, yaprakların alt yüzünde kahverengi küf tabakası var ve yapraklar kıvrılıp kuruyor",
+    "target": "leaf_mold",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "sebze_hastaliklari_zmtt.pdf | Domates Yaprak Küfü",
+    "expansion": ""
+   },
+   {
+    "q": "Fulvia fulva ile mücadelede havalandırma neden önemli?",
+    "target": "leaf_mold",
+    "type": "ad",
+    "first_hit": 3,
+    "top1": "ortualti_entegre.pdf | 9. Mücadelenin Yönetimi",
+    "expansion": ""
+   },
+   {
+    "q": "Yapraklarda toplu iğne başı büyüklüğünde, çok sayıda, ortası açık renkli kenarı koyu lekeler var; alt yapraklardan başlayıp yukarı çıkıyor",
+    "target": "septoria_leaf_spot",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": ""
+   },
+   {
+    "q": "Lekelerin ortasında büyüteçle bakınca küçük siyah noktalar görünüyor, yapraklar dökülüyor",
+    "target": "septoria_leaf_spot",
+    "type": "belirti",
+    "first_hit": 5,
+    "top1": "ortualti_entegre.pdf | 6.2.2 Domates Mildiyösü [Phytophthora infestans (Mont. de Ba",
+    "expansion": ""
+   },
+   {
+    "q": "Septoria lycopersici bitki artıklarında nasıl yaşar?",
+    "target": "septoria_leaf_spot",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "sebze_hastaliklari_zmtt.pdf | Sebzelerde Septorya Yaprak Lekesi",
+    "expansion": ""
+   },
+   {
+    "q": "Yapraklarda küçük, su emmiş gibi, sonra siyahlaşan köşeli lekeler var; meyvede kabuklu siğil gibi kabarıklıklar oluştu",
+    "target": "bacterial_spot",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+    "expansion": ""
+   },
+   {
+    "q": "Yağmurlu havada yaprak lekeleri birleşip yaprak yanıklığı yaptı, meyvelerde kabarcık şeklinde siyah lekeler var, tohumla geçtiğini duydum",
+    "target": "bacterial_spot",
+    "type": "belirti",
+    "first_hit": 6,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": ""
+   },
+   {
+    "q": "Xanthomonas vesicatoria ile bulaşık tohum nasıl temizlenir?",
+    "target": "bacterial_spot",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+    "expansion": ""
+   },
+   {
+    "q": "Domateste bakteriyel lekeye karşı ekim nöbeti kaç yıl olmalı?",
+    "target": "bacterial_spot",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+    "expansion": ""
+   },
+   {
+    "q": "Yaprakların üstünde iğne ucu gibi beyaz-sarı benekler oluştu, alt yüzünde tozlu gibi ince ağ var",
+    "target": "spider_mites",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "ortualti_entegre.pdf | 7.1.2 Sarı çayakarı [Polyphagotarsonemus latus Banks. (Acari",
+    "expansion": ""
+   },
+   {
+    "q": "Sıcak ve kuru havada yapraklar bronz renge döndü, büyüteçle bakınca alt yüzde çok küçük hareketli canlılar ve yumurtalar görüyorum",
+    "target": "spider_mites",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "ortualti_entegre.pdf | 6.1.6 Thripsler [Thrips tabaci Lind., Frankliniella occident",
+    "expansion": ""
+   },
+   {
+    "q": "Tetranychus urticae için sayım nasıl yapılır?",
+    "target": "spider_mites",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 6.1.5 Kırmızıörümcek [Tetranychus urticae Koch. (Acarina: Te",
+    "expansion": ""
+   },
+   {
+    "q": "Akarlara karşı avcı akar salımı yapılabilir mi?",
+    "target": "spider_mites",
+    "type": "ad",
+    "first_hit": null,
+    "top1": "sebze_zararlilari_zmtt.pdf | Sebzelerde Beyazsinek > 5.2 Biyolojik mücadele",
+    "expansion": ""
+   },
+   {
+    "q": "Genç yapraklar küçük kaldı, kenarlarından yukarı doğru kıvrılıp sarardı; bitki çalı gibi bodur kaldı ve çiçekleri döküldü",
+    "target": "yellow_leaf_curl_virus",
+    "type": "belirti",
+    "first_hit": 10,
+    "top1": "ortualti_entegre.pdf | 7.2.18.3 Bitki besin maddeleri alımında ve kullanımındaki dü",
+    "expansion": ""
+   },
+   {
+    "q": "Bitkilerin üzerinde çok sayıda beyaz küçük sinek uçuşuyor ve yapraklar kaşık gibi kıvrılıyor",
+    "target": "yellow_leaf_curl_virus",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.1.3 Tütün beyazsineği [Bemisia tabaci (Genn.)] ve Sera bey",
+    "expansion": ""
+   },
+   {
+    "q": "Bemisia tabaci hangi virüsü taşır?",
+    "target": "yellow_leaf_curl_virus",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.16 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow",
+    "expansion": ""
+   },
+   {
+    "q": "TYLCV'ye dayanıklı çeşit kullanmak işe yarar mı?",
+    "target": "yellow_leaf_curl_virus",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.16 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow",
+    "expansion": ""
+   },
+   {
+    "q": "Yapraklarda açık yeşil ve koyu yeşil alanlar karışık desen oluşturuyor, yapraklar eğreltiotu gibi incelip şekilsizleşti",
+    "target": "mosaic_virus",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+    "expansion": ""
+   },
+   {
+    "q": "Meyvelerde iç kısımda kahverengileşme ve düzensiz olgunlaşma var, yapraklar alacalı",
+    "target": "mosaic_virus",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "acik_alan_domates_entegre.pdf | 7.3.2 Meyvede görülen fizyolojik bozukluklar",
+    "expansion": ""
+   },
+   {
+    "q": "Domates mozaik virüsü sigara ile bulaşır mı?",
+    "target": "mosaic_virus",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+    "expansion": ""
+   },
+   {
+    "q": "ToMV ile bulaşık aletler nasıl dezenfekte edilir?",
+    "target": "mosaic_virus",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+    "expansion": ""
+   },
+   {
+    "q": "Yaprakların içinde beyaz, şeffaf galeriler var, meyvelerde de küçük delikler ve içinde tırtıl pisliği görüyorum",
+    "target": "tuta_absoluta",
+    "type": "belirti",
+    "first_hit": 5,
+    "top1": "ortualti_entegre.pdf | 6.1.3 Yaprak galerisinekleri [Liriomyza trifolii (Burgess), ",
+    "expansion": ""
+   },
+   {
+    "q": "Meyvenin sap altından açılmış delikler ve yaprakta yassı galeriler oluşmuş, küçük gri kelebekler uçuşuyor",
+    "target": "tuta_absoluta",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 6.1.1 Domates güvesi [Tuta absoluta (Meyrick) (Lepidoptera: ",
+    "expansion": ""
+   },
+   {
+    "q": "Tuta absoluta için kitle yakalama nasıl yapılır?",
+    "target": "tuta_absoluta",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 6.1.1 Domates güvesi [Tuta absoluta (Meyrick) (Lepidoptera: ",
+    "expansion": ""
+   },
+   {
+    "q": "Domates güvesinin doğal düşmanları nelerdir?",
+    "target": "tuta_absoluta",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.1.1 Domates güvesi, [Tuta absoluta (Meyrick) (Lepidoptera:",
+    "expansion": ""
+   },
+   {
+    "q": "Büyük yeşil tırtıllar meyvelerin içine girip oyuyor, meyveler çürüyor",
+    "target": "helicoverpa",
+    "type": "belirti",
+    "first_hit": 6,
+    "top1": "acik_alan_domates_entegre.pdf | 7.3.2 Meyvede görülen fizyolojik bozukluklar",
+    "expansion": ""
+   },
+   {
+    "q": "Helicoverpa armigera ile mücadelede ilaçlama zamanı nasıl belirlenir?",
+    "target": "helicoverpa",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.1.2 Yeşilkurt [Helicoverpa armigera (Hübn.) (Lep.:Noctuida",
+    "expansion": ""
+   },
+   {
+    "q": "Yeşilkurdun yumurtaları nereye bırakılır?",
+    "target": "helicoverpa",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.1.3 Yeşilkurt [Helicoverpa armigera (Hübn.) (Lep.:Noctuida",
+    "expansion": ""
+   },
+   {
+    "q": "Gece yapraklar ve olgun meyveler yeniyor, meyvelerde büyük oyuklar var; tırtıl rengi yeşil ile kahverengi arası",
+    "target": "helicoverpa",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "acik_alan_domates_entegre.pdf | 7.3.2 Meyvede görülen fizyolojik bozukluklar",
+    "expansion": ""
+   }
+  ]
+ },
+ "expand +ürün": {
+  "summary": {
+   "hit@1": 0.55,
+   "hit@3": 0.675,
+   "hit@5": 0.725,
+   "mrr@10": 0.6185416666666667,
+   "hit@3_by_type": {
+    "belirti": 0.5,
+    "ad": 0.8888888888888888
+   }
+  },
+  "rows": [
+   {
+    "q": "Yapraklarda kenardan başlayan büyük, düzensiz, su emmiş gibi koyu yeşil-kahverengi lekeler var; sabahları alt yüzde beyaz pamuk gibi bir tabaka görüyorum",
+    "target": "late_blight",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": "erken yaprak yanıklığı Alternaria solani"
+   },
+   {
+    "q": "Meyvelerde sert, yağlı görünümlü kahverengi lekeler çıktı, birkaç günde bütün tarla yanmış gibi oldu",
+    "target": "late_blight",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "acik_alan_domates_entegre.pdf | Ek 1",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Serin ve nemli havadan sonra gövdede kahverengi uzun lekeler oluştu, yapraklar kurudu",
+    "target": "late_blight",
+    "type": "belirti",
+    "first_hit": 2,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": "domates mildiyösü Phytophthora infestans"
+   },
+   {
+    "q": "Geç yanıklık hastalığı için hangi koşullarda ilaçlamaya başlanır?",
+    "target": "late_blight",
+    "type": "ad",
+    "first_hit": null,
+    "top1": "sebze_hastaliklari_zmtt.pdf | Yaprağı Yenen Sebzelerde Külleme > 4.2.1 İlaçlama zamanı",
+    "expansion": "erken yaprak yanıklığı Alternaria solani"
+   },
+   {
+    "q": "Phytophthora infestans nasıl kışı geçirir?",
+    "target": "late_blight",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 6.2.2 Domates Mildiyösü [Phytophthora infestans (Mont. de Ba",
+    "expansion": "besin elementi noksanlığı fizyolojik bozukluk"
+   },
+   {
+    "q": "En alttaki yaşlı yapraklarda koyu kahverengi, iç içe halkalar şeklinde lekeler var, çevresi sararıyor",
+    "target": "early_blight",
+    "type": "belirti",
+    "first_hit": 2,
+    "top1": "acik_alan_domates_entegre.pdf | Ek 1",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Fidelerde kökboğazında kahverengi çökük leke oluştu ve fideler devriliyor, yapraklarda da halkalı lekeler var",
+    "target": "early_blight",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s",
+    "expansion": "solgunluk kök çürüklüğü Fusarium"
+   },
+   {
+    "q": "Meyvenin sap tarafında siyah kadifemsi küf ile çökük leke var, yapraklarda da halkalı lekeler gördüm",
+    "target": "early_blight",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": "domates yaprak küfü Fulvia fulva"
+   },
+   {
+    "q": "Alternaria solani hangi sıcaklıkta gelişir?",
+    "target": "early_blight",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Erken yaprak yanıklığına karşı kültürel önlemler nelerdir?",
+    "target": "early_blight",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.2.2 Domates Erken Yaprak Yanıklığı Hastalığı (Alternaria s",
+    "expansion": "erken yaprak yanıklığı Alternaria solani"
+   },
+   {
+    "q": "Serada yaprakların üstünde soluk sarı lekeler, altında ise zeytin yeşili-kahverengi kadife gibi bir örtü oluştu",
+    "target": "leaf_mold",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "acik_alan_domates_entegre.pdf | Ek 1",
+    "expansion": "erken yaprak yanıklığı Alternaria solani"
+   },
+   {
+    "q": "Seradaki nem çok yüksek, yaprakların alt yüzünde kahverengi küf tabakası var ve yapraklar kıvrılıp kuruyor",
+    "target": "leaf_mold",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.4 Domates Yaprak Küfü [Fulvia fulva (Cooke) Cif. (=Clado",
+    "expansion": "domates yaprak küfü Fulvia fulva"
+   },
+   {
+    "q": "Fulvia fulva ile mücadelede havalandırma neden önemli?",
+    "target": "leaf_mold",
+    "type": "ad",
+    "first_hit": 2,
+    "top1": "sebze_zararlilari_zmtt.pdf | Sebzelerde Yaprakbitleri > 5.1 Kültürel Önlemler",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Yapraklarda toplu iğne başı büyüklüğünde, çok sayıda, ortası açık renkli kenarı koyu lekeler var; alt yapraklardan başlayıp yukarı çıkıyor",
+    "target": "septoria_leaf_spot",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": "erken yaprak yanıklığı Alternaria solani"
+   },
+   {
+    "q": "Lekelerin ortasında büyüteçle bakınca küçük siyah noktalar görünüyor, yapraklar dökülüyor",
+    "target": "septoria_leaf_spot",
+    "type": "belirti",
+    "first_hit": 8,
+    "top1": "ortualti_entegre.pdf | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+    "expansion": "bakteriyel leke Xanthomonas vesicatoria"
+   },
+   {
+    "q": "Septoria lycopersici bitki artıklarında nasıl yaşar?",
+    "target": "septoria_leaf_spot",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "sebze_hastaliklari_zmtt.pdf | Sebzelerde Septorya Yaprak Lekesi",
+    "expansion": "septorya yaprak lekesi Septoria lycopersici"
+   },
+   {
+    "q": "Yapraklarda küçük, su emmiş gibi, sonra siyahlaşan köşeli lekeler var; meyvede kabuklu siğil gibi kabarıklıklar oluştu",
+    "target": "bacterial_spot",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Yağmurlu havada yaprak lekeleri birleşip yaprak yanıklığı yaptı, meyvelerde kabarcık şeklinde siyah lekeler var, tohumla geçtiğini duydum",
+    "target": "bacterial_spot",
+    "type": "belirti",
+    "first_hit": 4,
+    "top1": "ortualti_entegre.pdf | 7.2.5 Domates ve Patlıcanda Erken Yaprak Yanıklığı [(Alterna",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Xanthomonas vesicatoria ile bulaşık tohum nasıl temizlenir?",
+    "target": "bacterial_spot",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+    "expansion": "bakteriyel benek Pseudomonas syringae"
+   },
+   {
+    "q": "Domateste bakteriyel lekeye karşı ekim nöbeti kaç yıl olmalı?",
+    "target": "bacterial_spot",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.2.10 Domates ve biberde bakteriyel leke [Xanthomonas vesic",
+    "expansion": "bakteriyel leke Xanthomonas vesicatoria"
+   },
+   {
+    "q": "Yaprakların üstünde iğne ucu gibi beyaz-sarı benekler oluştu, alt yüzünde tozlu gibi ince ağ var",
+    "target": "spider_mites",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "acik_alan_domates_entegre.pdf | Ek 1",
+    "expansion": "erken yaprak yanıklığı Alternaria solani"
+   },
+   {
+    "q": "Sıcak ve kuru havada yapraklar bronz renge döndü, büyüteçle bakınca alt yüzde çok küçük hareketli canlılar ve yumurtalar görüyorum",
+    "target": "spider_mites",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "ortualti_entegre.pdf | 7.2.18.3 Bitki besin maddeleri alımında ve kullanımındaki dü",
+    "expansion": "bakteriyel benek Pseudomonas syringae"
+   },
+   {
+    "q": "Tetranychus urticae için sayım nasıl yapılır?",
+    "target": "spider_mites",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 6.1.5 Kırmızıörümcek [Tetranychus urticae Koch. (Acarina: Te",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Akarlara karşı avcı akar salımı yapılabilir mi?",
+    "target": "spider_mites",
+    "type": "ad",
+    "first_hit": null,
+    "top1": "sebze_zararlilari_zmtt.pdf | Sebzelerde Beyazsinek > 5.2 Biyolojik mücadele",
+    "expansion": "yeşilkurt Helicoverpa armigera"
+   },
+   {
+    "q": "Genç yapraklar küçük kaldı, kenarlarından yukarı doğru kıvrılıp sarardı; bitki çalı gibi bodur kaldı ve çiçekleri döküldü",
+    "target": "yellow_leaf_curl_virus",
+    "type": "belirti",
+    "first_hit": 5,
+    "top1": "ortualti_entegre.pdf | 7.2.18.3 Bitki besin maddeleri alımında ve kullanımındaki dü",
+    "expansion": "erken yaprak yanıklığı Alternaria solani"
+   },
+   {
+    "q": "Bitkilerin üzerinde çok sayıda beyaz küçük sinek uçuşuyor ve yapraklar kaşık gibi kıvrılıyor",
+    "target": "yellow_leaf_curl_virus",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.1.3 Tütün beyazsineği [Bemisia tabaci (Genn.)] ve Sera bey",
+    "expansion": "domates sarı yaprak kıvırcıklık virüsü TYLCV Bemisia tabaci beyazsinek"
+   },
+   {
+    "q": "Bemisia tabaci hangi virüsü taşır?",
+    "target": "yellow_leaf_curl_virus",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.16 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow",
+    "expansion": "domates sarı yaprak kıvırcıklık virüsü TYLCV Bemisia tabaci beyazsinek"
+   },
+   {
+    "q": "TYLCV'ye dayanıklı çeşit kullanmak işe yarar mı?",
+    "target": "yellow_leaf_curl_virus",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.16 Domates sarı yaprak kıvırcıklık virüsü (Tomato yellow",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Yapraklarda açık yeşil ve koyu yeşil alanlar karışık desen oluşturuyor, yapraklar eğreltiotu gibi incelip şekilsizleşti",
+    "target": "mosaic_virus",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+    "expansion": "bakteriyel benek Pseudomonas syringae"
+   },
+   {
+    "q": "Meyvelerde iç kısımda kahverengileşme ve düzensiz olgunlaşma var, yapraklar alacalı",
+    "target": "mosaic_virus",
+    "type": "belirti",
+    "first_hit": 3,
+    "top1": "ortualti_entegre.pdf | 7.2.18.3 Bitki besin maddeleri alımında ve kullanımındaki dü",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Domates mozaik virüsü sigara ile bulaşır mı?",
+    "target": "mosaic_virus",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+    "expansion": "domates mozaik virüsü ToMV TMV"
+   },
+   {
+    "q": "ToMV ile bulaşık aletler nasıl dezenfekte edilir?",
+    "target": "mosaic_virus",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 7.2.14 Domates mozaik virüsü (Tomato mosaic tobamovirus, ToM",
+    "expansion": "bakteriyel benek Pseudomonas syringae"
+   },
+   {
+    "q": "Yaprakların içinde beyaz, şeffaf galeriler var, meyvelerde de küçük delikler ve içinde tırtıl pisliği görüyorum",
+    "target": "tuta_absoluta",
+    "type": "belirti",
+    "first_hit": 3,
+    "top1": "ortualti_entegre.pdf | 6.1.3 Yaprak galerisinekleri [Liriomyza trifolii (Burgess), ",
+    "expansion": "yaprak galerisineği Liriomyza"
+   },
+   {
+    "q": "Meyvenin sap altından açılmış delikler ve yaprakta yassı galeriler oluşmuş, küçük gri kelebekler uçuşuyor",
+    "target": "tuta_absoluta",
+    "type": "belirti",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 6.1.1 Domates güvesi [Tuta absoluta (Meyrick) (Lepidoptera: ",
+    "expansion": "yaprak galerisineği Liriomyza"
+   },
+   {
+    "q": "Tuta absoluta için kitle yakalama nasıl yapılır?",
+    "target": "tuta_absoluta",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 6.1.1 Domates güvesi [Tuta absoluta (Meyrick) (Lepidoptera: ",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Domates güvesinin doğal düşmanları nelerdir?",
+    "target": "tuta_absoluta",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.1.1 Domates güvesi, [Tuta absoluta (Meyrick) (Lepidoptera:",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Büyük yeşil tırtıllar meyvelerin içine girip oyuyor, meyveler çürüyor",
+    "target": "helicoverpa",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "ortualti_entegre.pdf | 7.2.9 Domateste Bakteriyel Benek [Pseudomonas syringae pv. t",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Helicoverpa armigera ile mücadelede ilaçlama zamanı nasıl belirlenir?",
+    "target": "helicoverpa",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "acik_alan_domates_entegre.pdf | 6.1.2 Yeşilkurt [Helicoverpa armigera (Hübn.) (Lep.:Noctuida",
+    "expansion": "bakteriyel kanser Clavibacter michiganensis"
+   },
+   {
+    "q": "Yeşilkurdun yumurtaları nereye bırakılır?",
+    "target": "helicoverpa",
+    "type": "ad",
+    "first_hit": 1,
+    "top1": "ortualti_entegre.pdf | 7.1.3 Yeşilkurt [Helicoverpa armigera (Hübn.) (Lep.:Noctuida",
+    "expansion": "yeşilkurt Helicoverpa armigera"
+   },
+   {
+    "q": "Gece yapraklar ve olgun meyveler yeniyor, meyvelerde büyük oyuklar var; tırtıl rengi yeşil ile kahverengi arası",
+    "target": "helicoverpa",
+    "type": "belirti",
+    "first_hit": null,
+    "top1": "acik_alan_domates_entegre.pdf | 7.3.2 Meyvede görülen fizyolojik bozukluklar",
+    "expansion": "domates pasakarı Aculops lycopersici"
+   }
+  ]
+ }
+}
